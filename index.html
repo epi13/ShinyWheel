@@ -1,0 +1,565 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Four-Boar Wall Habitat Planner</title>
+<style>
+  :root{
+    --bg:#111513;
+    --panel:#171d1a;
+    --panel-2:#1e2622;
+    --line:#344139;
+    --line-soft:#28322c;
+    --text:#eef4ef;
+    --muted:#a9b6ad;
+    --accent:#e8b95d;
+    --accent-2:#95b99c;
+    --danger:#e08472;
+    --wood:#a9754d;
+    --wood-dark:#6d4934;
+    --osb:#c69a67;
+    --liner:#a5c4aa;
+    --wire:#d3dbd5;
+    --shadow:0 20px 55px rgba(0,0,0,.28);
+    --radius:18px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;min-height:100%;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+  body{background:
+    radial-gradient(circle at 18% 0%,rgba(149,185,156,.13),transparent 30%),
+    radial-gradient(circle at 84% 10%,rgba(232,185,93,.09),transparent 28%),
+    var(--bg)}
+  button,input,select{font:inherit}
+  button{cursor:pointer}
+  .app{max-width:1680px;margin:auto;padding:24px}
+  header{display:flex;align-items:flex-end;justify-content:space-between;gap:28px;margin-bottom:18px}
+  h1{font-size:clamp(28px,4vw,52px);letter-spacing:-.045em;line-height:.98;margin:0;max-width:820px}
+  .subtitle{margin:12px 0 0;color:var(--muted);max-width:820px;font-size:15px;line-height:1.55}
+  .header-actions{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+  .button{border:1px solid var(--line);background:var(--panel-2);color:var(--text);border-radius:11px;padding:10px 14px;font-weight:700;font-size:13px;transition:.18s ease;box-shadow:none}
+  .button:hover{transform:translateY(-1px);border-color:#53645a}
+  .button.primary{background:var(--accent);border-color:var(--accent);color:#201b12}
+  .button.ghost{background:transparent}
+  .grid{display:grid;grid-template-columns:minmax(0,1fr) 350px;gap:16px}
+  .panel{background:linear-gradient(180deg,rgba(30,38,34,.96),rgba(23,29,26,.96));border:1px solid var(--line-soft);border-radius:var(--radius);box-shadow:var(--shadow)}
+  .canvas-panel{min-height:690px;overflow:hidden;position:relative}
+  .toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px;border-bottom:1px solid var(--line-soft);background:rgba(17,21,19,.52);backdrop-filter:blur(10px)}
+  .segmented{display:flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:11px;background:#111714}
+  .segmented button{border:0;border-radius:8px;background:transparent;color:var(--muted);font-weight:800;font-size:12px;padding:8px 11px}
+  .segmented button.active{background:var(--panel-2);color:var(--text);box-shadow:0 1px 0 rgba(255,255,255,.06)}
+  .view-controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+  .mini-toggle{display:flex;gap:7px;align-items:center;color:var(--muted);font-size:12px;font-weight:700}
+  .mini-toggle input{accent-color:var(--accent)}
+  .canvas-wrap{position:relative;height:620px;overflow:hidden;background:
+    linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px),
+    radial-gradient(circle at 50% 44%,rgba(149,185,156,.08),transparent 42%),
+    #101512;background-size:26px 26px,26px 26px,auto,auto}
+  canvas{display:block;width:100%;height:100%;touch-action:none}
+  .canvas-hint{position:absolute;left:18px;bottom:16px;color:#9eaaa2;font-size:12px;background:rgba(9,12,10,.68);padding:8px 10px;border-radius:9px;border:1px solid rgba(255,255,255,.07);pointer-events:none}
+  .legend{position:absolute;right:16px;bottom:15px;display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end;max-width:60%;pointer-events:none}
+  .legend span{font-size:11px;color:#c8d0ca;display:flex;align-items:center;gap:5px;background:rgba(9,12,10,.65);padding:6px 8px;border-radius:8px;border:1px solid rgba(255,255,255,.07)}
+  .swatch{width:9px;height:9px;border-radius:2px;display:inline-block}
+  .sidebar{padding:16px;display:flex;flex-direction:column;gap:14px;max-height:690px;overflow:auto}
+  .sidebar h2{font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:#ced8d0;margin:0 0 10px}
+  .control-section{padding-bottom:14px;border-bottom:1px solid var(--line-soft)}
+  .control-section:last-child{border-bottom:0}
+  .range-row{display:grid;grid-template-columns:1fr 68px;gap:10px;align-items:center;margin:11px 0}
+  .range-row label{font-size:13px;color:var(--muted);font-weight:700}
+  .range-row input[type=range]{width:100%;grid-column:1 / -1;accent-color:var(--accent)}
+  .value{justify-self:end;background:#101512;border:1px solid var(--line);border-radius:8px;padding:6px 8px;font-size:12px;font-weight:800;color:var(--text);min-width:60px;text-align:center}
+  .choice-row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:10px 0;color:var(--muted);font-size:13px;font-weight:700}
+  .choice-row select{background:#101512;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:7px 8px;max-width:155px}
+  .switch{position:relative;width:42px;height:23px;flex:0 0 auto}
+  .switch input{opacity:0;width:0;height:0}
+  .switch span{position:absolute;inset:0;background:#39443e;border-radius:999px;transition:.2s}
+  .switch span:after{content:"";position:absolute;width:17px;height:17px;left:3px;top:3px;background:white;border-radius:50%;transition:.2s}
+  .switch input:checked + span{background:var(--accent)}
+  .switch input:checked + span:after{transform:translateX(19px);background:#2c2517}
+  .stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+  .stat{background:#111714;border:1px solid var(--line-soft);border-radius:12px;padding:11px}
+  .stat strong{display:block;font-size:20px;letter-spacing:-.03em}
+  .stat small{display:block;color:var(--muted);font-size:11px;margin-top:2px}
+  .notice{border-left:3px solid var(--accent);background:rgba(232,185,93,.08);border-radius:0 10px 10px 0;padding:10px 12px;color:#dce4de;font-size:12px;line-height:1.45}
+  .notice.danger{border-color:var(--danger);background:rgba(224,132,114,.08)}
+  .lower{display:grid;grid-template-columns:minmax(0,1fr) 390px;gap:16px;margin-top:16px}
+  .tabs-panel{overflow:hidden}
+  .tabbar{display:flex;gap:4px;padding:12px;border-bottom:1px solid var(--line-soft);overflow:auto}
+  .tabbar button{border:0;background:transparent;color:var(--muted);font-weight:800;padding:9px 12px;border-radius:9px;white-space:nowrap}
+  .tabbar button.active{background:var(--panel-2);color:var(--text)}
+  .tab-content{padding:18px;min-height:410px}
+  .tab-pane{display:none}.tab-pane.active{display:block}
+  table{width:100%;border-collapse:collapse;font-size:12px}
+  th{text-align:left;color:#b7c3bb;font-size:10px;text-transform:uppercase;letter-spacing:.1em;padding:9px;border-bottom:1px solid var(--line)}
+  td{padding:10px 9px;border-bottom:1px solid var(--line-soft);vertical-align:top;color:#dce3de}
+  tr:hover td{background:rgba(255,255,255,.018)}
+  td strong{color:white}
+  .tag{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:3px 7px;color:var(--muted);font-size:10px;font-weight:800}
+  .summary-card{padding:18px}
+  .summary-card h3{margin:0 0 9px;font-size:20px;letter-spacing:-.025em}
+  .summary-card p{margin:0;color:var(--muted);font-size:13px;line-height:1.55}
+  .steps{counter-reset:step;margin-top:16px}
+  .step{position:relative;padding:0 0 17px 39px;color:#dfe5e0;font-size:13px;line-height:1.45}
+  .step:before{counter-increment:step;content:counter(step);position:absolute;left:0;top:-2px;width:25px;height:25px;border-radius:50%;background:var(--accent);color:#251f13;font-weight:900;display:grid;place-items:center;font-size:12px}
+  .step:not(:last-child):after{content:"";position:absolute;left:12px;top:25px;bottom:0;border-left:1px solid var(--line)}
+  .plan-svg{width:100%;height:auto;border:1px solid var(--line-soft);background:#101512;border-radius:13px}
+  .sheet-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:12px}
+  .sheet{background:#111714;border:1px solid var(--line-soft);border-radius:12px;padding:12px}
+  .sheet h4{margin:0 0 8px;font-size:13px}
+  .sheet svg{width:100%;height:auto;background:#0d120f;border-radius:8px}
+  .sheet p{color:var(--muted);font-size:11px;line-height:1.4;margin:8px 0 0}
+  .sources a{color:#d8bd7d;text-decoration:none}
+  .sources li{margin:9px 0;color:var(--muted);font-size:12px;line-height:1.45}
+  .print-only{display:none}
+  @media(max-width:1100px){.grid,.lower{grid-template-columns:1fr}.sidebar{max-height:none}.canvas-panel{min-height:auto}}
+  @media(max-width:680px){.app{padding:12px}.tab-content{overflow-x:auto}table{min-width:760px}header{align-items:flex-start;flex-direction:column}.header-actions{justify-content:flex-start}.canvas-wrap{height:500px}.toolbar{align-items:flex-start;flex-direction:column}.legend{display:none}.lower{grid-template-columns:1fr}.tab-content{padding:11px}.sidebar{padding:13px}.range-row{grid-template-columns:1fr 62px}}
+  @media print{
+    body{background:white;color:#111}.app{max-width:none;padding:0}.no-print,.sidebar,.canvas-hint,.legend{display:none!important}.grid,.lower{display:block}.panel{box-shadow:none;border:1px solid #bbb;background:white;color:#111;margin-bottom:12px}.canvas-panel{min-height:0}.canvas-wrap{height:430px;background:white}.toolbar{background:white}.tab-pane{display:block!important;break-inside:avoid;margin-bottom:22px}.tabbar{display:none}.tab-content{padding:12px}.summary-card p,.sources li,td{color:#333}th{color:#555}.print-only{display:block}h1{font-size:30px}.subtitle{color:#333}.button{display:none}.notice{color:#222;background:#f6f0df}.stat{background:white}.stat strong,.stat small{color:#111}
+  }
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <div>
+      <h1>Four-boar wall habitat planner</h1>
+      <p class="subtitle">An adjustable, wall-anchored two-tier habitat built around your 8-foot wall, 7/16-inch OSB, and 2×3 lumber. Default layout: four separate 48×36-inch open habitats with solid dividers, low optional lofts, and drop-front cleaning gates.</p>
+    </div>
+    <div class="header-actions no-print">
+      <button class="button ghost" id="resetBtn">Reset view</button>
+      <button class="button" id="csvBtn">Download cut list</button>
+      <button class="button primary" onclick="window.print()">Print plan</button>
+    </div>
+  </header>
+
+  <div class="grid">
+    <section class="panel canvas-panel">
+      <div class="toolbar no-print">
+        <div class="segmented" id="viewTabs">
+          <button data-view="3d" class="active">3D orbit</button>
+          <button data-view="front">Front elevation</button>
+          <button data-view="top">Top plan</button>
+        </div>
+        <div class="view-controls">
+          <label class="mini-toggle"><input type="checkbox" id="showFrame" checked> Frame</label>
+          <label class="mini-toggle"><input type="checkbox" id="showPanels" checked> Panels</label>
+          <label class="mini-toggle"><input type="checkbox" id="showLofts" checked> Lofts</label>
+          <label class="mini-toggle"><input type="checkbox" id="gateOpen"> Gates open</label>
+        </div>
+      </div>
+      <div class="canvas-wrap" id="canvasWrap">
+        <canvas id="scene"></canvas>
+        <div class="canvas-hint" id="canvasHint">Drag to orbit • wheel to zoom • click a habitat to inspect</div>
+        <div class="legend">
+          <span><i class="swatch" style="background:#9a6744"></i>2×3 frame</span>
+          <span><i class="swatch" style="background:#c69a67"></i>OSB / panels</span>
+          <span><i class="swatch" style="background:#a5c4aa"></i>washable liner</span>
+          <span><i class="swatch" style="background:#d3dbd5"></i>wire gate</span>
+        </div>
+      </div>
+    </section>
+
+    <aside class="panel sidebar">
+      <div class="control-section">
+        <h2>Footprint</h2>
+        <div class="range-row"><label for="width">Total wall width</label><span class="value" id="widthVal"></span><input id="width" type="range" min="84" max="96" step="2" value="96"></div>
+        <div class="range-row"><label for="depth">Habitat depth</label><span class="value" id="depthVal"></span><input id="depth" type="range" min="30" max="36" step="1" value="36"></div>
+        <div class="range-row"><label for="lowerH">Lower floor height</label><span class="value" id="lowerHVal"></span><input id="lowerH" type="range" min="22" max="32" step="1" value="26"></div>
+        <div class="range-row"><label for="upperH">Upper floor height</label><span class="value" id="upperHVal"></span><input id="upperH" type="range" min="46" max="56" step="1" value="50"></div>
+        <div class="range-row"><label for="wallH">Front / side height</label><span class="value" id="wallHVal"></span><input id="wallH" type="range" min="12" max="18" step="1" value="14"></div>
+      </div>
+
+      <div class="control-section">
+        <h2>Options</h2>
+        <div class="choice-row"><span>Optional low lofts</span><label class="switch"><input id="loftsEnabled" type="checkbox" checked><span></span></label></div>
+        <div class="choice-row"><span>Front material</span><select id="frontMaterial"><option value="welded">1×1 welded wire</option><option value="chicken">Chicken wire, capped</option><option value="clear">Clear panel + vents</option></select></div>
+        <div class="choice-row"><span>Liner type</span><select id="linerType"><option value="vinyl">Sheet vinyl basin</option><option value="coroplast">Coroplast tray</option><option value="frp">FRP over OSB</option><option value="fleece">Fleece + absorbent pad</option></select></div>
+        <div class="choice-row"><span>Front gate action</span><select id="gateType"><option value="drop">Drop-front cleaning shelf</option><option value="swing">Two side-swing doors</option><option value="lift">Lift-off framed panel</option></select></div>
+      </div>
+
+      <div class="control-section">
+        <h2>Live sizing</h2>
+        <div class="stat-grid">
+          <div class="stat"><strong id="areaStat">12.0</strong><small>sq ft per habitat</small></div>
+          <div class="stat"><strong id="reachStat">36</strong><small>inches to rear wall</small></div>
+          <div class="stat"><strong id="boardStat">—</strong><small>2×3×8 stock boards</small></div>
+          <div class="stat"><strong id="sheetStat">—</strong><small>4×8 OSB sheets</small></div>
+        </div>
+      </div>
+
+      <div class="control-section">
+        <div class="notice danger"><strong>Garage condition:</strong> use this only in a climate-controlled, draft-free garage with no vehicle exhaust, fuel, paint, solvent, pesticide, or sawdust exposure. Target roughly 65–75°F.</div>
+      </div>
+      <div class="control-section">
+        <div class="notice"><strong>Build assumption:</strong> rear ledgers are fastened into wall studs; front beams sit on three full-height posts. OSB is completely isolated from urine and chewing with a washable liner and capped edges. This is habitat furniture—not a climbing platform or storage rack.</div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="lower">
+    <section class="panel tabs-panel">
+      <div class="tabbar no-print" id="infoTabs">
+        <button class="active" data-tab="cutlist">Cut list</button>
+        <button data-tab="sheetplan">OSB sheet plan</button>
+        <button data-tab="details">Construction details</button>
+        <button data-tab="sources">Care notes</button>
+      </div>
+      <div class="tab-content">
+        <div class="tab-pane active" id="cutlist">
+          <table>
+            <thead><tr><th>Material</th><th>Cut size</th><th>Qty.</th><th>Use</th><th>Notes</th></tr></thead>
+            <tbody id="cutBody"></tbody>
+          </table>
+        </div>
+        <div class="tab-pane" id="sheetplan">
+          <div class="sheet-grid" id="sheetGrid"></div>
+        </div>
+        <div class="tab-pane" id="details">
+          <svg class="plan-svg" viewBox="0 0 1000 520" role="img" aria-label="Construction detail drawing">
+            <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="5" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#e8b95d"/></marker></defs>
+            <rect x="40" y="55" width="560" height="385" rx="10" fill="#111714" stroke="#344139"/>
+            <line x1="95" y1="400" x2="545" y2="400" stroke="#a9754d" stroke-width="15"/>
+            <line x1="95" y1="250" x2="545" y2="250" stroke="#a9754d" stroke-width="15"/>
+            <line x1="95" y1="90" x2="545" y2="90" stroke="#344139" stroke-width="8"/>
+            <line x1="105" y1="80" x2="105" y2="435" stroke="#9a6744" stroke-width="18"/>
+            <line x1="320" y1="80" x2="320" y2="435" stroke="#9a6744" stroke-width="18"/>
+            <line x1="535" y1="80" x2="535" y2="435" stroke="#9a6744" stroke-width="18"/>
+            <rect x="102" y="382" width="436" height="12" fill="#c69a67"/>
+            <rect x="102" y="232" width="436" height="12" fill="#c69a67"/>
+            <rect x="116" y="327" width="190" height="55" fill="#a5c4aa" opacity=".9"/>
+            <rect x="334" y="327" width="190" height="55" fill="#a5c4aa" opacity=".9"/>
+            <rect x="116" y="177" width="190" height="55" fill="#a5c4aa" opacity=".9"/>
+            <rect x="334" y="177" width="190" height="55" fill="#a5c4aa" opacity=".9"/>
+            <line x1="95" y1="398" x2="95" y2="325" stroke="#d3dbd5" stroke-width="5"/>
+            <line x1="545" y1="398" x2="545" y2="325" stroke="#d3dbd5" stroke-width="5"/>
+            <line x1="95" y1="248" x2="95" y2="175" stroke="#d3dbd5" stroke-width="5"/>
+            <line x1="545" y1="248" x2="545" y2="175" stroke="#d3dbd5" stroke-width="5"/>
+            <line x1="610" y1="382" x2="610" y2="400" stroke="#e8b95d" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+            <text x="628" y="395" fill="#e8b95d" font-size="14">7/16 in OSB deck</text>
+            <line x1="610" y1="325" x2="610" y2="382" stroke="#e8b95d" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+            <text x="628" y="358" fill="#e8b95d" font-size="14">removable 6 in curb</text>
+            <line x1="560" y1="250" x2="690" y2="210" stroke="#e8b95d" marker-end="url(#arrow)"/>
+            <text x="704" y="210" fill="#dce3de" font-size="14">rear ledger screwed into studs</text>
+            <line x1="535" y1="280" x2="700" y2="280" stroke="#e8b95d" marker-end="url(#arrow)"/>
+            <text x="714" y="284" fill="#dce3de" font-size="14">front posts at 0, 48 and 96 in</text>
+            <line x1="510" y1="348" x2="700" y2="348" stroke="#e8b95d" marker-end="url(#arrow)"/>
+            <text x="714" y="352" fill="#dce3de" font-size="14">drop-front gate on two hinges</text>
+            <text x="70" y="482" fill="#9eaaa2" font-size="13">Front elevation — not to scale. Add diagonal anti-rack braces at both ends and anchor the assembly to studs.</text>
+          </svg>
+        </div>
+        <div class="tab-pane sources" id="sources">
+          <ul>
+            <li><strong>Floor area:</strong> the default 48×36-inch compartment provides 12 square feet of main-floor area. The optional loft is enrichment only and is not counted toward the primary floor area.</li>
+            <li><strong>Walls and floor:</strong> keep the floor solid and non-slip; never use wire underfoot. Open-top walls should be at least about 12 inches high when other animals cannot access the enclosure.</li>
+            <li><strong>Front mesh:</strong> 1×1-inch welded wire is the preferred economical front. Chicken wire can work only as a vertical barrier when pulled tight inside a rigid frame, with every cut edge folded over and capped so noses and feet cannot contact sharp wire.</li>
+            <li><strong>Lofts:</strong> keep them low, with a wide ramp, textured surface, and side rails. They do not replace horizontal running space.</li>
+            <li><strong>Temperature:</strong> a garage must be continuously climate controlled. Avoid drafts and all vehicle, fuel, solvent, dust, and chemical exposure.</li>
+            <li><a href="https://www.humaneworld.org/en/resources/guinea-pig-housing-requirements" target="_blank" rel="noreferrer">Humane World for Animals — housing size, solid floors, open-top wall height, ventilation and temperature</a></li>
+            <li><a href="https://vcahospitals.com/know-your-pet/guinea-pigs-owning" target="_blank" rel="noreferrer">VCA Animal Hospitals — solid floors, cleaning, enrichment and temperature</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <aside class="panel summary-card">
+      <h3 id="selectedTitle">Whole assembly</h3>
+      <p id="selectedText">Two 8-foot decks divide into four separate 4-by-3-foot habitats. The lower deck is set near counter height for cleaning; the upper deck stays low enough to reach when its front gate is dropped.</p>
+      <div class="steps">
+        <div class="step"><strong>Frame and anchor.</strong> Locate wall studs, install the two rear ledgers level, then add front posts and doubled front beams.</div>
+        <div class="step"><strong>Deck and isolate the wood.</strong> Screw down OSB, seal edges, and install the chosen washable basin so urine cannot reach the OSB.</div>
+        <div class="step"><strong>Add solid dividers.</strong> Use 12-inch solid side and center panels; cap every wood edge exposed to chewing.</div>
+        <div class="step"><strong>Install cleaning fronts.</strong> Hang each framed gate at the bottom, add top latches, and limit its drop with two short chains or cables.</div>
+        <div class="step"><strong>Fit removable curbs.</strong> The 6-inch front curb clips behind the gate. Pull it out only when a tote or trash bag is positioned below.</div>
+      </div>
+    </aside>
+  </div>
+</div>
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const canvas = $('scene');
+  const ctx = canvas.getContext('2d');
+  const state = {
+    width:96, depth:36, lowerH:26, upperH:50, wallH:14,
+    lofts:true, view:'3d', showFrame:true, showPanels:true, showLofts:true, gateOpen:false,
+    yaw:-0.76, pitch:0.46, zoom:4.15, panX:0, panY:12, dragging:false, selected:null,
+    frontMaterial:'welded', linerType:'vinyl', gateType:'drop'
+  };
+
+  const palette={frame:'#9a6744',panel:'#c69a67',liner:'#a5c4aa',wire:'#d3dbd5',dark:'#1b221e',accent:'#e8b95d',selected:'#f1cf83'};
+  const facesDef=[[0,1,2,3],[4,7,6,5],[0,4,5,1],[1,5,6,2],[2,6,7,3],[4,0,3,7]];
+  const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+  const inches=v=>`${Math.round(v)} in`;
+  const feetIn=v=>{const f=Math.floor(v/12),i=Math.round(v-f*12);return `${f}′ ${i}″`};
+
+  function resize(){
+    const r=canvas.getBoundingClientRect(),dpr=Math.min(devicePixelRatio||1,2);
+    canvas.width=Math.round(r.width*dpr);canvas.height=Math.round(r.height*dpr);
+    ctx.setTransform(dpr,0,0,dpr,0,0);draw();
+  }
+  window.addEventListener('resize',resize);
+
+  function box(x,y,z,w,d,h,color,cat,id,alpha=1){return {x,y,z,w,d,h,color,cat,id,alpha}}
+  function buildObjects(){
+    const o=[], W=state.width,D=state.depth,L=state.lowerH,U=state.upperH,H=state.wallH, postTop=Math.max(U+H+8,68);
+    const unit=W/2, deckT=.44, frameH=2.5, frameT=1.5;
+    if(state.showFrame){
+      [L-frameH,U-frameH].forEach(z=>{
+        o.push(box(0,0,z,W,frameT,frameH,palette.frame,'frame'));
+        o.push(box(0,D-frameT,z,W,frameT,frameH,palette.frame,'frame'));
+        const spacing=16, n=Math.ceil(W/spacing);
+        for(let i=0;i<=n;i++){const x=Math.min(W-frameT,i*W/n);o.push(box(x,frameT,z,frameT,D-frameT*2,frameH,palette.frame,'frame'))}
+      });
+      [0,W/2-frameT/2,W-frameT].forEach(x=>o.push(box(x,D-frameT,0,frameT,frameT,postTop,palette.frame,'frame')));
+      // End anti-rack braces represented as slim vertical-ish blocks for clarity.
+      o.push(box(1,D-2.2,L-1,1,1.1,U-L+7,palette.frame,'frame'));
+      o.push(box(W-2,D-2.2,L-1,1,1.1,U-L+7,palette.frame,'frame'));
+    }
+    [L,U].forEach((z,level)=>{
+      o.push(box(0,0,z-deckT,W,D,deckT,palette.panel,'panel'));
+      for(let cage=0;cage<2;cage++){
+        const x=cage*unit, id=`${level}-${cage}`;
+        o.push(box(x+.65,.65,z+.02,unit-1.3,D-1.3,.18,palette.liner,'liner',id,.92));
+        // rear and side solid panels
+        if(state.showPanels){
+          o.push(box(x,0,z,.45,D? .55:.55,H,palette.panel,'panel',id));
+          o.push(box(x,0,z,unit,.55,Math.min(12,H),palette.panel,'panel',id));
+          if(cage===1) o.push(box(W-.45,0,z,.45,D,H,palette.panel,'panel',id));
+          if(cage===0) o.push(box(unit-.25,0,z,.5,D,H,palette.panel,'panel',id));
+        }
+        // front gate, closed or dropped flat
+        if(state.gateOpen && state.gateType==='drop') o.push(box(x+.6,D+.1,z-.3,unit-1.2,H,.35,palette.wire,'wire',id,.84));
+        else o.push(box(x+.6,D-.25,z+.15,unit-1.2,.35,H-.3,palette.wire,'wire',id,.68));
+        // removable 6-in curb
+        o.push(box(x+.9,D-.62,z+.22,unit-1.8,.18,6,palette.liner,'liner',id,.82));
+        if(state.lofts && state.showLofts){
+          const lw=Math.min(18,unit*.38), ld=Math.min(24,D*.68), lz=z+8;
+          const lx=x+unit-lw-2, ly=2;
+          o.push(box(lx,ly,lz,lw,ld,.55,palette.panel,'panel',id));
+          o.push(box(lx,ly,lz+.4,.5,ld,4,palette.panel,'panel',id));
+          o.push(box(lx+lw-.5,ly,lz+.4,.5,ld,4,palette.panel,'panel',id));
+          o.push(box(lx,ly,lz+.4,lw,.5,4,palette.panel,'panel',id));
+        }
+      }
+    });
+    return o;
+  }
+
+  function verts(b){
+    const {x,y,z,w,d,h}=b;
+    return [[x,y,z],[x+w,y,z],[x+w,y+d,z],[x,y+d,z],[x,y,z+h],[x+w,y,z+h],[x+w,y+d,z+h],[x,y+d,z+h]];
+  }
+  function project(p){
+    const W=state.width,D=state.depth,U=state.upperH;
+    let x=p[0]-W/2, y=p[1]-D/2, z=p[2]-(U+state.wallH)/2;
+    const cy=Math.cos(state.yaw),sy=Math.sin(state.yaw),cp=Math.cos(state.pitch),sp=Math.sin(state.pitch);
+    const x1=x*cy-y*sy, y1=x*sy+y*cy;
+    const y2=y1*cp-z*sp, z2=y1*sp+z*cp;
+    const r=canvas.getBoundingClientRect();
+    return {x:r.width/2+x1*state.zoom+state.panX,y:r.height/2+y2*state.zoom+state.panY,depth:z2};
+  }
+  function colorShade(hex,amt){
+    const n=parseInt(hex.slice(1),16),r=clamp((n>>16)+amt,0,255),g=clamp(((n>>8)&255)+amt,0,255),b=clamp((n&255)+amt,0,255);
+    return `rgb(${r},${g},${b})`;
+  }
+  function draw3D(){
+    const rect=canvas.getBoundingClientRect();ctx.clearRect(0,0,rect.width,rect.height);
+    const objs=buildObjects(), drawFaces=[];
+    objs.forEach((b,bi)=>{
+      const ps=verts(b).map(project);
+      facesDef.forEach((face,fi)=>{
+        const pts=face.map(i=>ps[i]);
+        const depth=pts.reduce((s,p)=>s+p.depth,0)/4;
+        drawFaces.push({pts,depth,b,bi,fi});
+      });
+    });
+    drawFaces.sort((a,b)=>a.depth-b.depth);
+    drawFaces.forEach(f=>{
+      const selected=state.selected && f.b.id===state.selected;
+      ctx.beginPath();ctx.moveTo(f.pts[0].x,f.pts[0].y);for(let i=1;i<f.pts.length;i++)ctx.lineTo(f.pts[i].x,f.pts[i].y);ctx.closePath();
+      const shade=[-9,11,-16,-3,7,-20][f.fi];
+      ctx.fillStyle=selected?colorShade(palette.selected,shade):colorShade(f.b.color,shade);
+      ctx.globalAlpha=f.b.alpha;ctx.fill();ctx.globalAlpha=1;
+      ctx.strokeStyle=selected?'rgba(255,235,172,.92)':'rgba(9,12,10,.54)';ctx.lineWidth=selected?1.5:.7;ctx.stroke();
+    });
+    drawGround();drawLabels();
+  }
+  function drawGround(){
+    const W=state.width,D=state.depth;
+    const corners=[[0,0,0],[W,0,0],[W,D+20,0],[0,D+20,0]].map(project);
+    ctx.beginPath();ctx.moveTo(corners[0].x,corners[0].y);corners.slice(1).forEach(p=>ctx.lineTo(p.x,p.y));ctx.closePath();ctx.strokeStyle='rgba(255,255,255,.08)';ctx.stroke();
+  }
+  function drawLabels(){
+    const unit=state.width/2;
+    [['Upper A',unit*.5,state.depth*.52,state.upperH+state.wallH+1,'0-0'],['Upper B',unit*1.5,state.depth*.52,state.upperH+state.wallH+1,'0-1'],['Lower A',unit*.5,state.depth*.52,state.lowerH+state.wallH+1,'1-0'],['Lower B',unit*1.5,state.depth*.52,state.lowerH+state.wallH+1,'1-1']].forEach(([t,x,y,z,id])=>{
+      // IDs are remapped visually below due to level creation order.
+      const p=project([x,y,z]);ctx.font='700 12px Inter, sans-serif';ctx.textAlign='center';ctx.fillStyle='rgba(241,246,242,.86)';ctx.fillText(t,p.x,p.y);
+    });
+  }
+  function drawFront(){
+    const r=canvas.getBoundingClientRect();ctx.clearRect(0,0,r.width,r.height);
+    const pad=64,W=state.width, top=state.upperH+state.wallH+9, sx=(r.width-pad*2)/W, sy=(r.height-pad*2)/top, s=Math.min(sx,sy), ox=(r.width-W*s)/2, oy=r.height-pad;
+    const X=x=>ox+x*s,Z=z=>oy-z*s;
+    ctx.strokeStyle='rgba(255,255,255,.08)';ctx.lineWidth=1;
+    for(let x=0;x<=W;x+=12){ctx.beginPath();ctx.moveTo(X(x),Z(0));ctx.lineTo(X(x),Z(top));ctx.stroke()}
+    [state.lowerH,state.upperH].forEach(z=>{
+      ctx.fillStyle=palette.panel;ctx.fillRect(X(0),Z(z),W*s,Math.max(3,.44*s));
+      ctx.fillStyle=palette.frame;ctx.fillRect(X(0),Z(z-2.5),W*s,2.5*s);
+      ctx.fillStyle='rgba(165,196,170,.86)';ctx.fillRect(X(1),Z(z+state.wallH),((W/2)-2)*s,state.wallH*s);ctx.fillRect(X(W/2+1),Z(z+state.wallH),((W/2)-2)*s,state.wallH*s);
+      ctx.strokeStyle=palette.wire;ctx.lineWidth=2;ctx.strokeRect(X(.8),Z(z+state.wallH),((W/2)-1.6)*s,state.wallH*s);ctx.strokeRect(X(W/2+.8),Z(z+state.wallH),((W/2)-1.6)*s,state.wallH*s);
+    });
+    [0,W/2-1.5/2,W-1.5].forEach(x=>{ctx.fillStyle=palette.frame;ctx.fillRect(X(x),Z(top),1.5*s,top*s)});
+    dimLine(ctx,X(0),Z(3),X(W),Z(3),feetIn(W));
+    dimLine(ctx,X(W)+26,Z(0),X(W)+26,Z(state.lowerH),inches(state.lowerH));
+    dimLine(ctx,X(W)+52,Z(0),X(W)+52,Z(state.upperH),inches(state.upperH));
+    ctx.fillStyle='#dfe7e1';ctx.font='800 13px Inter';ctx.textAlign='center';
+    ctx.fillText(`${feetIn(W/2)} habitat`,X(W/4),Z(state.upperH+state.wallH+4));ctx.fillText(`${feetIn(W/2)} habitat`,X(W*.75),Z(state.upperH+state.wallH+4));
+  }
+  function drawTop(){
+    const r=canvas.getBoundingClientRect();ctx.clearRect(0,0,r.width,r.height);
+    const pad=70,s=Math.min((r.width-pad*2)/state.width,(r.height-pad*2)/state.depth),ox=(r.width-state.width*s)/2,oy=(r.height-state.depth*s)/2;
+    const X=x=>ox+x*s,Y=y=>oy+y*s;
+    ctx.fillStyle=palette.panel;ctx.fillRect(X(0),Y(0),state.width*s,state.depth*s);
+    ctx.fillStyle='rgba(165,196,170,.9)';ctx.fillRect(X(.7),Y(.7),(state.width/2-1.4)*s,(state.depth-1.4)*s);ctx.fillRect(X(state.width/2+.7),Y(.7),(state.width/2-1.4)*s,(state.depth-1.4)*s);
+    ctx.fillStyle=palette.panel;ctx.fillRect(X(state.width/2-.25),Y(0),.5*s,state.depth*s);
+    if(state.lofts){
+      const unit=state.width/2,lw=Math.min(18,unit*.38),ld=Math.min(24,state.depth*.68);
+      [0,unit].forEach(x=>{ctx.fillStyle='rgba(198,154,103,.92)';ctx.fillRect(X(x+unit-lw-2),Y(2),lw*s,ld*s)});
+    }
+    ctx.strokeStyle=palette.wire;ctx.lineWidth=3;ctx.strokeRect(X(0),Y(0),state.width*s,state.depth*s);
+    dimLine(ctx,X(0),Y(state.depth)+34,X(state.width),Y(state.depth)+34,feetIn(state.width));
+    dimLine(ctx,X(0)-34,Y(0),X(0)-34,Y(state.depth),feetIn(state.depth));
+    ctx.fillStyle='#18201c';ctx.font='900 18px Inter';ctx.textAlign='center';ctx.fillText(`${(state.width/2*state.depth/144).toFixed(1)} sq ft`,X(state.width/4),Y(state.depth/2));ctx.fillText(`${(state.width/2*state.depth/144).toFixed(1)} sq ft`,X(state.width*.75),Y(state.depth/2));
+  }
+  function dimLine(c,x1,y1,x2,y2,label){
+    c.strokeStyle=palette.accent;c.fillStyle=palette.accent;c.lineWidth=1.2;c.beginPath();c.moveTo(x1,y1);c.lineTo(x2,y2);c.stroke();
+    const a=Math.atan2(y2-y1,x2-x1),ah=6;
+    [[x1,y1,a],[x2,y2,a+Math.PI]].forEach(([x,y,ang])=>{c.beginPath();c.moveTo(x,y);c.lineTo(x+Math.cos(ang+.6)*ah,y+Math.sin(ang+.6)*ah);c.moveTo(x,y);c.lineTo(x+Math.cos(ang-.6)*ah,y+Math.sin(ang-.6)*ah);c.stroke()});
+    c.font='800 12px Inter';c.textAlign='center';c.fillText(label,(x1+x2)/2,(y1+y2)/2-8);
+  }
+  function draw(){if(state.view==='3d')draw3D();else if(state.view==='front')drawFront();else drawTop()}
+
+  function stockBoards(lengths,stock=96){
+    const bins=[];lengths.slice().sort((a,b)=>b-a).forEach(len=>{
+      let idx=bins.findIndex(rem=>rem>=len);
+      if(idx<0){bins.push(stock-len)}else bins[idx]-=len;
+    });
+    return bins.length;
+  }
+  function materialData(){
+    const W=state.width,D=state.depth,H=state.wallH,post=Math.max(state.upperH+H+8,68), unit=W/2;
+    const nJoist=Math.ceil(W/16)+1, joist=Math.max(24,D-3), gateW=unit-1.5;
+    const frameLengths=[W,W,W,W,W,W,post,post,post,...Array(nJoist*2).fill(joist),20,20,20,20];
+    const boards=stockBoards(frameLengths);
+    const deckArea=2*W*D, backArea=2*W*12, sidesArea=6*D*12, loftArea=state.lofts?4*Math.min(18,unit*.38)*Math.min(24,D*.68):0;
+    const sheets=Math.ceil((deckArea+backArea+sidesArea+loftArea)/4608*1.08);
+    const rows=[
+      ['2×3 lumber',`${feetIn(W)} long`,2,'Rear wall ledgers','Fasten into studs with structural screws'],
+      ['2×3 lumber',`${feetIn(W)} long`,4,'Doubled front beams','Two plies at each deck level'],
+      ['2×3 lumber',`${inches(post)} long`,3,'Full-height front posts','Left, center and right'],
+      ['2×3 lumber',`${inches(joist)} long`,nJoist*2,'Deck joists / crossmembers',`About 16 in on center; ${nJoist} per level`],
+      ['2×3 lumber','20 in',4,'End anti-rack braces','Use offcuts where possible'],
+      ['7/16 in OSB',`${feetIn(W)} × ${feetIn(D)}`,2,'Main decks','One deck per level'],
+      ['7/16 in OSB',`${feetIn(W)} × 12 in`,2,'Rear splash panels','Can come from deck-sheet offcuts at 36 in depth'],
+      ['7/16 in OSB',`${feetIn(D)} × 12 in`,6,'End and center dividers','Three panels per level'],
+      ['1×2 or decorative lumber',`${inches(gateW)} long`,8,'Gate top and bottom rails','Two rails per gate'],
+      ['1×2 or decorative lumber',`${inches(H)} long`,8,'Gate side stiles','Two stiles per gate'],
+      [state.frontMaterial==='welded'?'1×1 welded wire':state.frontMaterial==='chicken'?'Chicken wire':'Clear panel',`${inches(gateW-2)} × ${inches(H-2)}`,4,'Front gate infill',state.frontMaterial==='chicken'?'Fold and cap every cut edge':'Keep openings at or below about 1 in'],
+      [state.linerType==='vinyl'?'Sheet vinyl':state.linerType==='coroplast'?'Coroplast':state.linerType==='frp'?'FRP liner':'Fleece + absorbent pad',`${inches(unit+12)} × ${inches(D+6)}`,4,'Washable basin / liner','Allows 6 in side and rear upturns'],
+      ['Coroplast / clear plastic',`${inches(gateW-1)} × 6 in`,4,'Removable front bedding curbs','Slide into simple wood or metal clips'],
+      ['Heavy hinges','2½–3 in',8,'Front gates','Two per gate'],
+      ['Barrel bolts / draw latches','—',8,'Gate top latches','Two per gate'],
+      ['Chain or coated cable','12–16 in',8,'Drop-front supports','Two per gate; adjust to level'],
+      ['Structural screws','5/16 × 4 in',16,'Ledger-to-stud anchorage','Confirm wall construction and stud condition'],
+      ['Construction screws','#9 × 3 in',100,'Frame assembly','Exterior-coated or structural-rated'],
+      ['Washers + short screws','—',1,'Wire and liner fastening','One small box / lot']
+    ];
+    if(state.lofts){
+      const lw=Math.min(18,unit*.38),ld=Math.min(24,D*.68);
+      rows.splice(9,0,['7/16 in OSB or misc lumber',`${inches(lw)} × ${inches(ld)}`,4,'Low loft decks','Mount about 8 in above main floor']);
+      rows.splice(10,0,['1×10 or misc lumber','10 × 24 in',4,'Loft ramps','Add non-slip texture and 2–3 in side rails']);
+    }
+    return {rows,boards,sheets,nJoist,joist,post,gateW};
+  }
+  function updateUI(){
+    ['width','depth','lowerH','upperH','wallH'].forEach(k=>{$(k+'Val').textContent=inches(state[k]);$(k).value=state[k]});
+    $('areaStat').textContent=(state.width/2*state.depth/144).toFixed(1);$('reachStat').textContent=state.depth;
+    const md=materialData();$('boardStat').textContent=md.boards;$('sheetStat').textContent=md.sheets;
+    $('cutBody').innerHTML=md.rows.map(r=>`<tr><td><strong>${r[0]}</strong></td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td>${r[4]}</td></tr>`).join('');
+    updateSheets(md.sheets);draw();
+  }
+  function updateSheets(count){
+    const W=state.width,D=state.depth, unit=W/2;
+    const diagrams=[];
+    for(let i=1;i<=count;i++){
+      let shapes='';let desc='';
+      if(i<=2){
+        const deckH=Math.min(36,D)/48*180;
+        shapes=`<rect x="12" y="12" width="360" height="${deckH}" fill="#c69a67"/><text x="192" y="${12+deckH/2}" fill="#1b1812" text-anchor="middle" font-size="13" font-weight="800">DECK ${i}</text><rect x="12" y="${12+deckH}" width="360" height="${180-deckH}" fill="#9f784e"/><text x="192" y="${12+deckH+(180-deckH)/2}" fill="#17130e" text-anchor="middle" font-size="11" font-weight="800">12 in REAR SPLASH</text>`;
+        desc=`Rip one ${feetIn(D)}-deep deck from a 4×8 sheet. At the 36-inch default, the remaining 12-inch strip becomes the rear splash.`;
+      }else if(i===3){
+        for(let row=0;row<2;row++)for(let col=0;col<4;col++){const x=12+col*90,y=12+row*68;shapes+=`<rect x="${x}" y="${y}" width="86" height="64" fill="#c69a67"/><text x="${x+43}" y="${y+35}" fill="#211a13" text-anchor="middle" font-size="10" font-weight="800">12×${Math.round(D)}</text>`}
+        desc='Cut six side/divider panels. The two extra panel spaces are useful for mistakes, chew guards, or front curbs.';
+      }else{
+        const lw=Math.min(18,unit*.38),ld=Math.min(24,D*.68);
+        for(let row=0;row<2;row++)for(let col=0;col<2;col++){const x=20+col*175,y=20+row*82;shapes+=`<rect x="${x}" y="${y}" width="150" height="68" fill="#c69a67"/><text x="${x+75}" y="${y+38}" fill="#211a13" text-anchor="middle" font-size="11" font-weight="800">LOFT ${Math.round(lw)}×${Math.round(ld)}</text>`}
+        desc='Optional loft sheet. This sheet may be avoided by using your miscellaneous heavier or decorative lumber for loft decks and ramps.';
+      }
+      diagrams.push(`<div class="sheet"><h4>4×8 OSB sheet ${i}</h4><svg viewBox="0 0 384 204"><rect x="8" y="8" width="368" height="188" rx="4" fill="#1a211d" stroke="#56635b"/>${shapes}</svg><p>${desc}</p></div>`);
+    }
+    $('sheetGrid').innerHTML=diagrams.join('');
+  }
+
+  function setSelected(id){
+    state.selected=id;
+    if(!id){$('selectedTitle').textContent='Whole assembly';$('selectedText').textContent='Two 8-foot decks divide into four separate 4-by-3-foot habitats. The lower deck is set near counter height for cleaning; the upper deck stays low enough to reach when its front gate is dropped.'}
+    else{
+      const [level,cage]=id.split('-').map(Number),unit=state.width/2;
+      $('selectedTitle').textContent=`${level===0?'Lower':'Upper'} habitat ${cage===0?'A':'B'}`;
+      $('selectedText').textContent=`This compartment is ${feetIn(unit)} wide by ${feetIn(state.depth)} deep, providing ${(unit*state.depth/144).toFixed(1)} square feet on the main floor. Its solid center divider keeps neighboring males from biting through shared wire, while the open front maintains airflow and visibility.`;
+    }
+    draw();
+  }
+
+  function pickCage(mx,my){
+    if(state.view!=='3d')return;
+    const candidates=[];
+    const unit=state.width/2;
+    [[state.lowerH,0],[state.lowerH,1],[state.upperH,0],[state.upperH,1]].forEach(([z,cage],idx)=>{
+      const x=cage*unit;const pts=[[x,0,z],[x+unit,0,z],[x+unit,state.depth,z],[x,state.depth,z],[x,0,z+state.wallH],[x+unit,0,z+state.wallH],[x+unit,state.depth,z+state.wallH],[x,state.depth,z+state.wallH]].map(project);
+      const minX=Math.min(...pts.map(p=>p.x)),maxX=Math.max(...pts.map(p=>p.x)),minY=Math.min(...pts.map(p=>p.y)),maxY=Math.max(...pts.map(p=>p.y));
+      if(mx>=minX&&mx<=maxX&&my>=minY&&my<=maxY)candidates.push({id:`${z===state.lowerH?0:1}-${cage}`,area:(maxX-minX)*(maxY-minY)});
+    });
+    setSelected(candidates.sort((a,b)=>a.area-b.area)[0]?.id||null);
+  }
+
+  // Bind controls
+  ['width','depth','lowerH','upperH','wallH'].forEach(k=>$(k).addEventListener('input',e=>{state[k]=+e.target.value;if(k==='lowerH'&&state.upperH-state.lowerH<20){state.upperH=state.lowerH+20;$('upperH').value=state.upperH}if(k==='upperH'&&state.upperH-state.lowerH<20){state.lowerH=state.upperH-20;$('lowerH').value=state.lowerH}updateUI()}));
+  $('loftsEnabled').addEventListener('change',e=>{state.lofts=e.target.checked;updateUI()});
+  $('showFrame').addEventListener('change',e=>{state.showFrame=e.target.checked;draw()});
+  $('showPanels').addEventListener('change',e=>{state.showPanels=e.target.checked;draw()});
+  $('showLofts').addEventListener('change',e=>{state.showLofts=e.target.checked;draw()});
+  $('gateOpen').addEventListener('change',e=>{state.gateOpen=e.target.checked;draw()});
+  $('frontMaterial').addEventListener('change',e=>{state.frontMaterial=e.target.value;updateUI()});
+  $('linerType').addEventListener('change',e=>{state.linerType=e.target.value;updateUI()});
+  $('gateType').addEventListener('change',e=>{state.gateType=e.target.value;draw()});
+  $('viewTabs').addEventListener('click',e=>{if(!e.target.dataset.view)return;state.view=e.target.dataset.view;[...$('viewTabs').children].forEach(b=>b.classList.toggle('active',b===e.target));$('canvasHint').textContent=state.view==='3d'?'Drag to orbit • wheel to zoom • click a habitat to inspect':'Dimensions update from the controls at right';draw()});
+  $('infoTabs').addEventListener('click',e=>{if(!e.target.dataset.tab)return;[...$('infoTabs').children].forEach(b=>b.classList.toggle('active',b===e.target));document.querySelectorAll('.tab-pane').forEach(p=>p.classList.toggle('active',p.id===e.target.dataset.tab))});
+  $('resetBtn').addEventListener('click',()=>{state.yaw=-.76;state.pitch=.46;state.zoom=4.15;state.panX=0;state.panY=12;setSelected(null)});
+  $('csvBtn').addEventListener('click',()=>{
+    const rows=[['Material','Cut size','Quantity','Use','Notes'],...materialData().rows];
+    const csv=rows.map(r=>r.map(v=>`"${String(v).replaceAll('"','""')}"`).join(',')).join('\n');
+    const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='guinea-pig-habitat-cut-list.csv';a.click();URL.revokeObjectURL(a.href);
+  });
+
+  canvas.addEventListener('pointerdown',e=>{if(state.view!=='3d')return;state.dragging=true;state.moved=false;state.startX=e.clientX;state.startY=e.clientY;state.syaw=state.yaw;state.spitch=state.pitch;canvas.setPointerCapture(e.pointerId)});
+  canvas.addEventListener('pointermove',e=>{if(!state.dragging)return;const dx=e.clientX-state.startX,dy=e.clientY-state.startY;if(Math.abs(dx)+Math.abs(dy)>4)state.moved=true;state.yaw=state.syaw+dx*.008;state.pitch=clamp(state.spitch+dy*.006,-.1,1.05);draw()});
+  canvas.addEventListener('pointerup',e=>{if(!state.dragging)return;state.dragging=false;if(!state.moved){const r=canvas.getBoundingClientRect();pickCage(e.clientX-r.left,e.clientY-r.top)}});
+  canvas.addEventListener('wheel',e=>{if(state.view!=='3d')return;e.preventDefault();state.zoom=clamp(state.zoom*(e.deltaY>0?.92:1.08),2.2,7.5);draw()},{passive:false});
+
+  updateUI();resize();
+})();
+</script>
+</body>
+</html>
