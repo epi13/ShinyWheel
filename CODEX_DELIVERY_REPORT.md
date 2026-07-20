@@ -61,7 +61,7 @@ The 499 records cover 400 Paldea and 200 Kitakami slots with regional overlap re
 
 `vite.config.ts` uses `base: '/ShinyWheel/'`; generated JavaScript and CSS resolve under the repository subpath. The core dataset is bundled. Artwork is remotely enhanced but has a tested usable fallback. No localhost or server runtime is embedded in the built site.
 
-`.github/workflows/pages.yml` triggers on `main` pushes and manual dispatch, installs Node 22 with npm caching, runs `npm ci`, the complete validation command, Chromium browser tests, configures Pages, uploads `dist`, and deploys with the official Pages actions. Permissions are `contents: read`, `pages: write`, and `id-token: write`, with a `github-pages` environment and deployment concurrency. The repository Pages API was successfully changed from legacy branch publishing to `build_type: workflow` during this run.
+`.github/workflows/pages.yml` triggers on `main` pushes and manual dispatch, installs Node 24 LTS with npm caching, runs `npm ci`, the complete validation command, Chromium browser tests, configures Pages, uploads `dist`, and deploys with the official Pages actions. Permissions are `contents: read`, `pages: write`, and `id-token: write`, with a `github-pages` environment and deployment concurrency. The repository Pages API was successfully changed from legacy branch publishing to `build_type: workflow` during this run. After the first successful deployment exposed a Node 20 action-runtime warning, the workflow was refreshed to the current official majors: checkout/setup-node v7, configure-pages v6, upload-pages-artifact v5, and deploy-pages v5. The repeat deployment passed without that warning.
 
 ## Validation and delivery evidence
 
@@ -79,7 +79,17 @@ Browser testing used Playwright because the Browser plugin was not available. Th
 
 ## GitHub delivery
 
-The previous run created commit `11fb538` and draft PR #1 (`https://github.com/epi13/ShinyWheel/pull/1`). This section is finalized after the recovery commit is pushed, checks complete, the PR is merged, and the Pages deployment is verified.
+The previous run created commit `11fb538` and draft PR #1. This recovery run created `eecfe18` (“Complete recovery audit and responsive QA”) on `codex/shinywheel-pages-recovery`, pushed it, and opened ready PR #2 at `https://github.com/epi13/ShinyWheel/pull/2`. PR #1 was closed with a supersession note. PR #2 was mergeable with no configured pull-request checks and was squash-merged into `main` as `c6bd2d54c6ddb04f335cdb476a54bb95e7830c70`.
+
+The first main deployment succeeded at `https://github.com/epi13/ShinyWheel/actions/runs/29717842862`. Its only annotation was the action-runtime deprecation warning described above. This run then created `cb5c4b7` (“Refresh GitHub Pages action runtimes”), pushed `codex/shinywheel-actions-refresh`, opened and merged PR #3 at `https://github.com/epi13/ShinyWheel/pull/3`, and updated `main` to `4536f185789ce460701c0bcadcb2c746b2ef0f7c`. The replacement deployment `https://github.com/epi13/ShinyWheel/actions/runs/29717965511` completed successfully, including all validation, browser tests, artifact upload, and deployment, with no annotations.
+
+This final report update is delivered through a separate branch and pull request so repository protections and the documented PR workflow remain intact. Its merge commit becomes the final `main` commit.
+
+## Live-site verification
+
+The final site is `https://epi13.github.io/ShinyWheel/`. GitHub Pages reports `status: built`, HTTPS enforced, and `build_type: workflow`. The live HTML, hashed JavaScript, and hashed CSS each returned HTTP 200; the page title and meaningful application shell rendered, and asset URLs resolved beneath `/ShinyWheel/`.
+
+A clean Playwright Chromium session on the live URL generated and completed Umbreon, made 15 Smart Pick selections and 15 Pure Random selections without returning it, reloaded persisted state and confirmed continued exclusion, found it in Completed Hunts, restored it through the confirmation dialog, and exercised the 390×844 mobile navigation/result screen. The persisted schema version was 2. There were zero page or console errors. Rapid rerolls cancelled superseded artwork requests as expected; this is browser request cancellation, not a 404 or application failure. Desktop and mobile live screenshots were inspected outside the repository and matched the deployed design.
 
 ## Remaining limitations
 
