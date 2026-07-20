@@ -1,0 +1,7106 @@
+[
+  {
+    "id": "species-23",
+    "nationalId": 23,
+    "name": "Ekans",
+    "species": "Ekans",
+    "artworkId": 23,
+    "dex": {
+      "kitakami": 18
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-23",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-24",
+    "nationalId": 24,
+    "name": "Arbok",
+    "species": "Arbok",
+    "artworkId": 24,
+    "dex": {
+      "kitakami": 19
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-24",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-25",
+    "nationalId": 25,
+    "name": "Pikachu",
+    "species": "Pikachu",
+    "artworkId": 25,
+    "dex": {
+      "paldea": 74,
+      "kitakami": 21
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-25",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-26",
+    "nationalId": 26,
+    "name": "Raichu",
+    "species": "Raichu",
+    "artworkId": 26,
+    "dex": {
+      "paldea": 75,
+      "kitakami": 22
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-26",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-27",
+    "nationalId": 27,
+    "name": "Sandshrew",
+    "species": "Sandshrew",
+    "artworkId": 27,
+    "dex": {
+      "kitakami": 116
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-27",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-28",
+    "nationalId": 28,
+    "name": "Sandslash",
+    "species": "Sandslash",
+    "artworkId": 28,
+    "dex": {
+      "kitakami": 117
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-28",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-35",
+    "nationalId": 35,
+    "name": "Clefairy",
+    "species": "Clefairy",
+    "artworkId": 35,
+    "dex": {
+      "kitakami": 152
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-35",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-36",
+    "nationalId": 36,
+    "name": "Clefable",
+    "species": "Clefable",
+    "artworkId": 36,
+    "dex": {
+      "kitakami": 153
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-36",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-37",
+    "nationalId": 37,
+    "name": "Vulpix",
+    "species": "Vulpix",
+    "artworkId": 37,
+    "dex": {
+      "kitakami": 37
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-37",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-38",
+    "nationalId": 38,
+    "name": "Ninetales",
+    "species": "Ninetales",
+    "artworkId": 38,
+    "dex": {
+      "kitakami": 38
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-38",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-39",
+    "nationalId": 39,
+    "name": "Jigglypuff",
+    "species": "Jigglypuff",
+    "artworkId": 39,
+    "dex": {
+      "paldea": 60
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-39",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-40",
+    "nationalId": 40,
+    "name": "Wigglytuff",
+    "species": "Wigglytuff",
+    "artworkId": 40,
+    "dex": {
+      "paldea": 61
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-40",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-48",
+    "nationalId": 48,
+    "name": "Venonat",
+    "species": "Venonat",
+    "artworkId": 48,
+    "dex": {
+      "paldea": 256
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-48",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-49",
+    "nationalId": 49,
+    "name": "Venomoth",
+    "species": "Venomoth",
+    "artworkId": 49,
+    "dex": {
+      "paldea": 257
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-49",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-50",
+    "nationalId": 50,
+    "name": "Diglett",
+    "species": "Diglett",
+    "artworkId": 50,
+    "dex": {
+      "paldea": 148
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-50",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-51",
+    "nationalId": 51,
+    "name": "Dugtrio",
+    "species": "Dugtrio",
+    "artworkId": 51,
+    "dex": {
+      "paldea": 149
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-51",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-52",
+    "nationalId": 52,
+    "name": "Meowth",
+    "species": "Meowth",
+    "artworkId": 52,
+    "dex": {
+      "paldea": 141
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-52",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-53",
+    "nationalId": 53,
+    "name": "Persian",
+    "species": "Persian",
+    "artworkId": 53,
+    "dex": {
+      "paldea": 142
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-53",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-54",
+    "nationalId": 54,
+    "name": "Psyduck",
+    "species": "Psyduck",
+    "artworkId": 54,
+    "dex": {
+      "paldea": 55
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-54",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-55",
+    "nationalId": 55,
+    "name": "Golduck",
+    "species": "Golduck",
+    "artworkId": 55,
+    "dex": {
+      "paldea": 56
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-55",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-56",
+    "nationalId": 56,
+    "name": "Mankey",
+    "species": "Mankey",
+    "artworkId": 56,
+    "dex": {
+      "paldea": 158,
+      "kitakami": 99
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-56",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-57",
+    "nationalId": 57,
+    "name": "Primeape",
+    "species": "Primeape",
+    "artworkId": 57,
+    "dex": {
+      "paldea": 159,
+      "kitakami": 100
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-57",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-58",
+    "nationalId": 58,
+    "name": "Growlithe",
+    "species": "Growlithe",
+    "artworkId": 58,
+    "dex": {
+      "paldea": 213,
+      "kitakami": 78
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-58",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-59",
+    "nationalId": 59,
+    "name": "Arcanine",
+    "species": "Arcanine",
+    "artworkId": 59,
+    "dex": {
+      "paldea": 214,
+      "kitakami": 79
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-59",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-60",
+    "nationalId": 60,
+    "name": "Poliwag",
+    "species": "Poliwag",
+    "artworkId": 60,
+    "dex": {
+      "kitakami": 39
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-60",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-61",
+    "nationalId": 61,
+    "name": "Poliwhirl",
+    "species": "Poliwhirl",
+    "artworkId": 61,
+    "dex": {
+      "kitakami": 40
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-61",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-62",
+    "nationalId": 62,
+    "name": "Poliwrath",
+    "species": "Poliwrath",
+    "artworkId": 62,
+    "dex": {
+      "kitakami": 41
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-62",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-69",
+    "nationalId": 69,
+    "name": "Bellsprout",
+    "species": "Bellsprout",
+    "artworkId": 69,
+    "dex": {
+      "kitakami": 23
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-69",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-70",
+    "nationalId": 70,
+    "name": "Weepinbell",
+    "species": "Weepinbell",
+    "artworkId": 70,
+    "dex": {
+      "kitakami": 24
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-70",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-71",
+    "nationalId": 71,
+    "name": "Victreebel",
+    "species": "Victreebel",
+    "artworkId": 71,
+    "dex": {
+      "kitakami": 25
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-71",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-74",
+    "nationalId": 74,
+    "name": "Geodude",
+    "species": "Geodude",
+    "artworkId": 74,
+    "dex": {
+      "kitakami": 80
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-74",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-75",
+    "nationalId": 75,
+    "name": "Graveler",
+    "species": "Graveler",
+    "artworkId": 75,
+    "dex": {
+      "kitakami": 81
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-75",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-76",
+    "nationalId": 76,
+    "name": "Golem",
+    "species": "Golem",
+    "artworkId": 76,
+    "dex": {
+      "kitakami": 82
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-76",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-79",
+    "nationalId": 79,
+    "name": "Slowpoke",
+    "species": "Slowpoke",
+    "artworkId": 79,
+    "dex": {
+      "paldea": 324
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-79",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-80",
+    "nationalId": 80,
+    "name": "Slowbro",
+    "species": "Slowbro",
+    "artworkId": 80,
+    "dex": {
+      "paldea": 325
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-80",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-81",
+    "nationalId": 81,
+    "name": "Magnemite",
+    "species": "Magnemite",
+    "artworkId": 81,
+    "dex": {
+      "paldea": 209
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-81",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-82",
+    "nationalId": 82,
+    "name": "Magneton",
+    "species": "Magneton",
+    "artworkId": 82,
+    "dex": {
+      "paldea": 210
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-82",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-88",
+    "nationalId": 88,
+    "name": "Grimer",
+    "species": "Grimer",
+    "artworkId": 88,
+    "dex": {
+      "paldea": 194
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-88",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-89",
+    "nationalId": 89,
+    "name": "Muk",
+    "species": "Muk",
+    "artworkId": 89,
+    "dex": {
+      "paldea": 195
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-89",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-90",
+    "nationalId": 90,
+    "name": "Shellder",
+    "species": "Shellder",
+    "artworkId": 90,
+    "dex": {
+      "paldea": 329
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-90",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-91",
+    "nationalId": 91,
+    "name": "Cloyster",
+    "species": "Cloyster",
+    "artworkId": 91,
+    "dex": {
+      "paldea": 330
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-91",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-92",
+    "nationalId": 92,
+    "name": "Gastly",
+    "species": "Gastly",
+    "artworkId": 92,
+    "dex": {
+      "paldea": 68,
+      "kitakami": 118
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-92",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-93",
+    "nationalId": 93,
+    "name": "Haunter",
+    "species": "Haunter",
+    "artworkId": 93,
+    "dex": {
+      "paldea": 69,
+      "kitakami": 119
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-93",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-94",
+    "nationalId": 94,
+    "name": "Gengar",
+    "species": "Gengar",
+    "artworkId": 94,
+    "dex": {
+      "paldea": 70,
+      "kitakami": 120
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-94",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-96",
+    "nationalId": 96,
+    "name": "Drowzee",
+    "species": "Drowzee",
+    "artworkId": 96,
+    "dex": {
+      "paldea": 66
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-96",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-97",
+    "nationalId": 97,
+    "name": "Hypno",
+    "species": "Hypno",
+    "artworkId": 97,
+    "dex": {
+      "paldea": 67
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-97",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-100",
+    "nationalId": 100,
+    "name": "Voltorb",
+    "species": "Voltorb",
+    "artworkId": 100,
+    "dex": {
+      "paldea": 207
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-100",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-101",
+    "nationalId": 101,
+    "name": "Electrode",
+    "species": "Electrode",
+    "artworkId": 101,
+    "dex": {
+      "paldea": 208
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-101",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-109",
+    "nationalId": 109,
+    "name": "Koffing",
+    "species": "Koffing",
+    "artworkId": 109,
+    "dex": {
+      "kitakami": 135
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-109",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-110",
+    "nationalId": 110,
+    "name": "Weezing",
+    "species": "Weezing",
+    "artworkId": 110,
+    "dex": {
+      "kitakami": 136
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-110",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-113",
+    "nationalId": 113,
+    "name": "Chansey",
+    "species": "Chansey",
+    "artworkId": 113,
+    "dex": {
+      "paldea": 44
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-113",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-123",
+    "nationalId": 123,
+    "name": "Scyther",
+    "species": "Scyther",
+    "artworkId": 123,
+    "dex": {
+      "paldea": 260
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-123",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-128",
+    "nationalId": 128,
+    "name": "Paldean Tauros",
+    "species": "Tauros",
+    "artworkId": 10250,
+    "form": "Combat Breed shown. Scarlet can also encounter the Blaze Breed.",
+    "dex": {
+      "paldea": 223
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-128",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-129",
+    "nationalId": 129,
+    "name": "Magikarp",
+    "species": "Magikarp",
+    "artworkId": 129,
+    "dex": {
+      "paldea": 134,
+      "kitakami": 43
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-129",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-130",
+    "nationalId": 130,
+    "name": "Gyarados",
+    "species": "Gyarados",
+    "artworkId": 130,
+    "dex": {
+      "paldea": 135,
+      "kitakami": 44
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-130",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-132",
+    "nationalId": 132,
+    "name": "Ditto",
+    "species": "Ditto",
+    "artworkId": 132,
+    "dex": {
+      "paldea": 212
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-132",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-133",
+    "nationalId": 133,
+    "name": "Eevee",
+    "species": "Eevee",
+    "artworkId": 133,
+    "dex": {
+      "paldea": 179
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-133",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-134",
+    "nationalId": 134,
+    "name": "Vaporeon",
+    "species": "Vaporeon",
+    "artworkId": 134,
+    "dex": {
+      "paldea": 180
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-134",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-135",
+    "nationalId": 135,
+    "name": "Jolteon",
+    "species": "Jolteon",
+    "artworkId": 135,
+    "dex": {
+      "paldea": 181
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-135",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-136",
+    "nationalId": 136,
+    "name": "Flareon",
+    "species": "Flareon",
+    "artworkId": 136,
+    "dex": {
+      "paldea": 182
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-136",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-143",
+    "nationalId": 143,
+    "name": "Snorlax",
+    "species": "Snorlax",
+    "artworkId": 143,
+    "dex": {
+      "kitakami": 103
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-143",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-147",
+    "nationalId": 147,
+    "name": "Dratini",
+    "species": "Dratini",
+    "artworkId": 147,
+    "dex": {
+      "paldea": 347
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-147",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-148",
+    "nationalId": 148,
+    "name": "Dragonair",
+    "species": "Dragonair",
+    "artworkId": 148,
+    "dex": {
+      "paldea": 348
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-148",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-149",
+    "nationalId": 149,
+    "name": "Dragonite",
+    "species": "Dragonite",
+    "artworkId": 149,
+    "dex": {
+      "paldea": 349
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-149",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-161",
+    "nationalId": 161,
+    "name": "Sentret",
+    "species": "Sentret",
+    "artworkId": 161,
+    "dex": {
+      "kitakami": 26
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-161",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-162",
+    "nationalId": 162,
+    "name": "Furret",
+    "species": "Furret",
+    "artworkId": 162,
+    "dex": {
+      "kitakami": 27
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-162",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-163",
+    "nationalId": 163,
+    "name": "Hoothoot",
+    "species": "Hoothoot",
+    "artworkId": 163,
+    "dex": {
+      "kitakami": 45
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-163",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-164",
+    "nationalId": 164,
+    "name": "Noctowl",
+    "species": "Noctowl",
+    "artworkId": 164,
+    "dex": {
+      "kitakami": 46
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-164",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-167",
+    "nationalId": 167,
+    "name": "Spinarak",
+    "species": "Spinarak",
+    "artworkId": 167,
+    "dex": {
+      "kitakami": 1
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-167",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-168",
+    "nationalId": 168,
+    "name": "Ariados",
+    "species": "Ariados",
+    "artworkId": 168,
+    "dex": {
+      "kitakami": 2
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-168",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-172",
+    "nationalId": 172,
+    "name": "Pichu",
+    "species": "Pichu",
+    "artworkId": 172,
+    "dex": {
+      "paldea": 73,
+      "kitakami": 20
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-172",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-173",
+    "nationalId": 173,
+    "name": "Cleffa",
+    "species": "Cleffa",
+    "artworkId": 173,
+    "dex": {
+      "kitakami": 151
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-173",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-174",
+    "nationalId": 174,
+    "name": "Igglybuff",
+    "species": "Igglybuff",
+    "artworkId": 174,
+    "dex": {
+      "paldea": 59
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-174",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-179",
+    "nationalId": 179,
+    "name": "Mareep",
+    "species": "Mareep",
+    "artworkId": 179,
+    "dex": {
+      "paldea": 101
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-179",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-180",
+    "nationalId": 180,
+    "name": "Flaaffy",
+    "species": "Flaaffy",
+    "artworkId": 180,
+    "dex": {
+      "paldea": 102
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-180",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-181",
+    "nationalId": 181,
+    "name": "Ampharos",
+    "species": "Ampharos",
+    "artworkId": 181,
+    "dex": {
+      "paldea": 103
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-181",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-183",
+    "nationalId": 183,
+    "name": "Marill",
+    "species": "Marill",
+    "artworkId": 183,
+    "dex": {
+      "paldea": 47
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-183",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-184",
+    "nationalId": 184,
+    "name": "Azumarill",
+    "species": "Azumarill",
+    "artworkId": 184,
+    "dex": {
+      "paldea": 48
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-184",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-185",
+    "nationalId": 185,
+    "name": "Sudowoodo",
+    "species": "Sudowoodo",
+    "artworkId": 185,
+    "dex": {
+      "paldea": 88,
+      "kitakami": 84
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-185",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-186",
+    "nationalId": 186,
+    "name": "Politoed",
+    "species": "Politoed",
+    "artworkId": 186,
+    "dex": {
+      "kitakami": 42
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-186",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-187",
+    "nationalId": 187,
+    "name": "Hoppip",
+    "species": "Hoppip",
+    "artworkId": 187,
+    "dex": {
+      "paldea": 16
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-187",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-188",
+    "nationalId": 188,
+    "name": "Skiploom",
+    "species": "Skiploom",
+    "artworkId": 188,
+    "dex": {
+      "paldea": 17
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-188",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-189",
+    "nationalId": 189,
+    "name": "Jumpluff",
+    "species": "Jumpluff",
+    "artworkId": 189,
+    "dex": {
+      "paldea": 18
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-189",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-190",
+    "nationalId": 190,
+    "name": "Aipom",
+    "species": "Aipom",
+    "artworkId": 190,
+    "dex": {
+      "kitakami": 47
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-190",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-191",
+    "nationalId": 191,
+    "name": "Sunkern",
+    "species": "Sunkern",
+    "artworkId": 191,
+    "dex": {
+      "paldea": 31
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-191",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-192",
+    "nationalId": 192,
+    "name": "Sunflora",
+    "species": "Sunflora",
+    "artworkId": 192,
+    "dex": {
+      "paldea": 32
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-192",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-193",
+    "nationalId": 193,
+    "name": "Yanma",
+    "species": "Yanma",
+    "artworkId": 193,
+    "dex": {
+      "kitakami": 3
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-193",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-194",
+    "nationalId": 194,
+    "name": "Wooper",
+    "species": "Wooper",
+    "artworkId": 194,
+    "form": "Paldea uses Paldean Wooper; Kitakami uses Johtonian Wooper. Pick either form for this hunt.",
+    "dex": {
+      "paldea": 53,
+      "kitakami": 5
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-194",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-195",
+    "nationalId": 195,
+    "name": "Quagsire",
+    "species": "Quagsire",
+    "artworkId": 195,
+    "dex": {
+      "kitakami": 6
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-195",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-196",
+    "nationalId": 196,
+    "name": "Espeon",
+    "species": "Espeon",
+    "artworkId": 196,
+    "dex": {
+      "paldea": 183
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-196",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-197",
+    "nationalId": 197,
+    "name": "Umbreon",
+    "species": "Umbreon",
+    "artworkId": 197,
+    "dex": {
+      "paldea": 184
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-197",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-198",
+    "nationalId": 198,
+    "name": "Murkrow",
+    "species": "Murkrow",
+    "artworkId": 198,
+    "dex": {
+      "paldea": 232
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-198",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-199",
+    "nationalId": 199,
+    "name": "Slowking",
+    "species": "Slowking",
+    "artworkId": 199,
+    "dex": {
+      "paldea": 326
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-199",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-200",
+    "nationalId": 200,
+    "name": "Misdreavus",
+    "species": "Misdreavus",
+    "artworkId": 200,
+    "dex": {
+      "paldea": 114
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-200",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-203",
+    "nationalId": 203,
+    "name": "Girafarig",
+    "species": "Girafarig",
+    "artworkId": 203,
+    "dex": {
+      "paldea": 192
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-203",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-204",
+    "nationalId": 204,
+    "name": "Pineco",
+    "species": "Pineco",
+    "artworkId": 204,
+    "dex": {
+      "paldea": 258
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-204",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-205",
+    "nationalId": 205,
+    "name": "Forretress",
+    "species": "Forretress",
+    "artworkId": 205,
+    "dex": {
+      "paldea": 259
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-205",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-206",
+    "nationalId": 206,
+    "name": "Dunsparce",
+    "species": "Dunsparce",
+    "artworkId": 206,
+    "dex": {
+      "paldea": 188,
+      "kitakami": 160
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-206",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-207",
+    "nationalId": 207,
+    "name": "Gligar",
+    "species": "Gligar",
+    "artworkId": 207,
+    "dex": {
+      "kitakami": 121
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-207",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-211",
+    "nationalId": 211,
+    "name": "Qwilfish",
+    "species": "Qwilfish",
+    "artworkId": 211,
+    "dex": {
+      "paldea": 331
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-211",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-212",
+    "nationalId": 212,
+    "name": "Scizor",
+    "species": "Scizor",
+    "artworkId": 212,
+    "dex": {
+      "paldea": 261
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-212",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-214",
+    "nationalId": 214,
+    "name": "Heracross",
+    "species": "Heracross",
+    "artworkId": 214,
+    "dex": {
+      "paldea": 262,
+      "kitakami": 49
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-214",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-215",
+    "nationalId": 215,
+    "name": "Sneasel",
+    "species": "Sneasel",
+    "artworkId": 215,
+    "dex": {
+      "paldea": 230,
+      "kitakami": 170
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-215",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-216",
+    "nationalId": 216,
+    "name": "Teddiursa",
+    "species": "Teddiursa",
+    "artworkId": 216,
+    "dex": {
+      "paldea": 215
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-216",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-217",
+    "nationalId": 217,
+    "name": "Ursaring",
+    "species": "Ursaring",
+    "artworkId": 217,
+    "dex": {
+      "paldea": 216
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-217",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-218",
+    "nationalId": 218,
+    "name": "Slugma",
+    "species": "Slugma",
+    "artworkId": 218,
+    "dex": {
+      "kitakami": 144
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-218",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-219",
+    "nationalId": 219,
+    "name": "Magcargo",
+    "species": "Magcargo",
+    "artworkId": 219,
+    "dex": {
+      "kitakami": 145
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-219",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-220",
+    "nationalId": 220,
+    "name": "Swinub",
+    "species": "Swinub",
+    "artworkId": 220,
+    "dex": {
+      "kitakami": 50
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-220",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-221",
+    "nationalId": 221,
+    "name": "Piloswine",
+    "species": "Piloswine",
+    "artworkId": 221,
+    "dex": {
+      "kitakami": 51
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-221",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-225",
+    "nationalId": 225,
+    "name": "Delibird",
+    "species": "Delibird",
+    "artworkId": 225,
+    "dex": {
+      "paldea": 354
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-225",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-228",
+    "nationalId": 228,
+    "name": "Houndour",
+    "species": "Houndour",
+    "artworkId": 228,
+    "dex": {
+      "paldea": 25,
+      "kitakami": 123
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-228",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-229",
+    "nationalId": 229,
+    "name": "Houndoom",
+    "species": "Houndoom",
+    "artworkId": 229,
+    "dex": {
+      "paldea": 26,
+      "kitakami": 124
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-229",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-231",
+    "nationalId": 231,
+    "name": "Phanpy",
+    "species": "Phanpy",
+    "artworkId": 231,
+    "dex": {
+      "paldea": 122
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-231",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-232",
+    "nationalId": 232,
+    "name": "Donphan",
+    "species": "Donphan",
+    "artworkId": 232,
+    "dex": {
+      "paldea": 123
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-232",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-234",
+    "nationalId": 234,
+    "name": "Stantler",
+    "species": "Stantler",
+    "artworkId": 234,
+    "dex": {
+      "paldea": 204,
+      "kitakami": 53
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-234",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-242",
+    "nationalId": 242,
+    "name": "Blissey",
+    "species": "Blissey",
+    "artworkId": 242,
+    "dex": {
+      "paldea": 45
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-242",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-246",
+    "nationalId": 246,
+    "name": "Larvitar",
+    "species": "Larvitar",
+    "artworkId": 246,
+    "dex": {
+      "paldea": 316
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-246",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-247",
+    "nationalId": 247,
+    "name": "Pupitar",
+    "species": "Pupitar",
+    "artworkId": 247,
+    "dex": {
+      "paldea": 317
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-247",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-248",
+    "nationalId": 248,
+    "name": "Tyranitar",
+    "species": "Tyranitar",
+    "artworkId": 248,
+    "dex": {
+      "paldea": 318
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-248",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-261",
+    "nationalId": 261,
+    "name": "Poochyena",
+    "species": "Poochyena",
+    "artworkId": 261,
+    "dex": {
+      "kitakami": 7
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-261",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-262",
+    "nationalId": 262,
+    "name": "Mightyena",
+    "species": "Mightyena",
+    "artworkId": 262,
+    "dex": {
+      "kitakami": 8
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-262",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-270",
+    "nationalId": 270,
+    "name": "Lotad",
+    "species": "Lotad",
+    "artworkId": 270,
+    "dex": {
+      "kitakami": 104
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-270",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-271",
+    "nationalId": 271,
+    "name": "Lombre",
+    "species": "Lombre",
+    "artworkId": 271,
+    "dex": {
+      "kitakami": 105
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-271",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-272",
+    "nationalId": 272,
+    "name": "Ludicolo",
+    "species": "Ludicolo",
+    "artworkId": 272,
+    "dex": {
+      "kitakami": 106
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-272",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-273",
+    "nationalId": 273,
+    "name": "Seedot",
+    "species": "Seedot",
+    "artworkId": 273,
+    "dex": {
+      "kitakami": 54
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-273",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-274",
+    "nationalId": 274,
+    "name": "Nuzleaf",
+    "species": "Nuzleaf",
+    "artworkId": 274,
+    "dex": {
+      "kitakami": 55
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-274",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-275",
+    "nationalId": 275,
+    "name": "Shiftry",
+    "species": "Shiftry",
+    "artworkId": 275,
+    "dex": {
+      "kitakami": 56
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-275",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-278",
+    "nationalId": 278,
+    "name": "Wingull",
+    "species": "Wingull",
+    "artworkId": 278,
+    "dex": {
+      "paldea": 132
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-278",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-279",
+    "nationalId": 279,
+    "name": "Pelipper",
+    "species": "Pelipper",
+    "artworkId": 279,
+    "dex": {
+      "paldea": 133
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-279",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-280",
+    "nationalId": 280,
+    "name": "Ralts",
+    "species": "Ralts",
+    "artworkId": 280,
+    "dex": {
+      "paldea": 62,
+      "kitakami": 57
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-280",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-281",
+    "nationalId": 281,
+    "name": "Kirlia",
+    "species": "Kirlia",
+    "artworkId": 281,
+    "dex": {
+      "paldea": 63,
+      "kitakami": 58
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-281",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-282",
+    "nationalId": 282,
+    "name": "Gardevoir",
+    "species": "Gardevoir",
+    "artworkId": 282,
+    "dex": {
+      "paldea": 64,
+      "kitakami": 59
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-282",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-283",
+    "nationalId": 283,
+    "name": "Surskit",
+    "species": "Surskit",
+    "artworkId": 283,
+    "dex": {
+      "paldea": 49,
+      "kitakami": 149
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-283",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-284",
+    "nationalId": 284,
+    "name": "Masquerain",
+    "species": "Masquerain",
+    "artworkId": 284,
+    "dex": {
+      "paldea": 50,
+      "kitakami": 150
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-284",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-285",
+    "nationalId": 285,
+    "name": "Shroomish",
+    "species": "Shroomish",
+    "artworkId": 285,
+    "dex": {
+      "paldea": 106
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-285",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-286",
+    "nationalId": 286,
+    "name": "Breloom",
+    "species": "Breloom",
+    "artworkId": 286,
+    "dex": {
+      "paldea": 107
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-286",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-287",
+    "nationalId": 287,
+    "name": "Slakoth",
+    "species": "Slakoth",
+    "artworkId": 287,
+    "dex": {
+      "paldea": 78
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-287",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-288",
+    "nationalId": 288,
+    "name": "Vigoroth",
+    "species": "Vigoroth",
+    "artworkId": 288,
+    "dex": {
+      "paldea": 79
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-288",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-289",
+    "nationalId": 289,
+    "name": "Slaking",
+    "species": "Slaking",
+    "artworkId": 289,
+    "dex": {
+      "paldea": 80
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-289",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-296",
+    "nationalId": 296,
+    "name": "Makuhita",
+    "species": "Makuhita",
+    "artworkId": 296,
+    "dex": {
+      "paldea": 116
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-296",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-297",
+    "nationalId": 297,
+    "name": "Hariyama",
+    "species": "Hariyama",
+    "artworkId": 297,
+    "dex": {
+      "paldea": 117
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-297",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-298",
+    "nationalId": 298,
+    "name": "Azurill",
+    "species": "Azurill",
+    "artworkId": 298,
+    "dex": {
+      "paldea": 46
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-298",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-299",
+    "nationalId": 299,
+    "name": "Nosepass",
+    "species": "Nosepass",
+    "artworkId": 299,
+    "dex": {
+      "kitakami": 107
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-299",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-302",
+    "nationalId": 302,
+    "name": "Sableye",
+    "species": "Sableye",
+    "artworkId": 302,
+    "dex": {
+      "paldea": 297
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-302",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-307",
+    "nationalId": 307,
+    "name": "Meditite",
+    "species": "Meditite",
+    "artworkId": 307,
+    "dex": {
+      "paldea": 161
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-307",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-308",
+    "nationalId": 308,
+    "name": "Medicham",
+    "species": "Medicham",
+    "artworkId": 308,
+    "dex": {
+      "paldea": 162
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-308",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-313",
+    "nationalId": 313,
+    "name": "Volbeat",
+    "species": "Volbeat",
+    "artworkId": 313,
+    "dex": {
+      "kitakami": 9
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-313",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-314",
+    "nationalId": 314,
+    "name": "Illumise",
+    "species": "Illumise",
+    "artworkId": 314,
+    "dex": {
+      "kitakami": 10
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-314",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-316",
+    "nationalId": 316,
+    "name": "Gulpin",
+    "species": "Gulpin",
+    "artworkId": 316,
+    "dex": {
+      "paldea": 139
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-316",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-317",
+    "nationalId": 317,
+    "name": "Swalot",
+    "species": "Swalot",
+    "artworkId": 317,
+    "dex": {
+      "paldea": 140
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-317",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-322",
+    "nationalId": 322,
+    "name": "Numel",
+    "species": "Numel",
+    "artworkId": 322,
+    "dex": {
+      "paldea": 151
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-322",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-323",
+    "nationalId": 323,
+    "name": "Camerupt",
+    "species": "Camerupt",
+    "artworkId": 323,
+    "dex": {
+      "paldea": 152
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-323",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-324",
+    "nationalId": 324,
+    "name": "Torkoal",
+    "species": "Torkoal",
+    "artworkId": 324,
+    "dex": {
+      "paldea": 150
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-324",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-325",
+    "nationalId": 325,
+    "name": "Spoink",
+    "species": "Spoink",
+    "artworkId": 325,
+    "dex": {
+      "paldea": 111,
+      "kitakami": 125
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-325",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-326",
+    "nationalId": 326,
+    "name": "Grumpig",
+    "species": "Grumpig",
+    "artworkId": 326,
+    "dex": {
+      "paldea": 112,
+      "kitakami": 126
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-326",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-331",
+    "nationalId": 331,
+    "name": "Cacnea",
+    "species": "Cacnea",
+    "artworkId": 331,
+    "dex": {
+      "paldea": 252
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-331",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-332",
+    "nationalId": 332,
+    "name": "Cacturne",
+    "species": "Cacturne",
+    "artworkId": 332,
+    "dex": {
+      "paldea": 253
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-332",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-333",
+    "nationalId": 333,
+    "name": "Swablu",
+    "species": "Swablu",
+    "artworkId": 333,
+    "dex": {
+      "paldea": 219
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-333",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-334",
+    "nationalId": 334,
+    "name": "Altaria",
+    "species": "Altaria",
+    "artworkId": 334,
+    "dex": {
+      "paldea": 220
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-334",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-335",
+    "nationalId": 335,
+    "name": "Zangoose",
+    "species": "Zangoose",
+    "artworkId": 335,
+    "dex": {
+      "paldea": 217
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-335",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-336",
+    "nationalId": 336,
+    "name": "Seviper",
+    "species": "Seviper",
+    "artworkId": 336,
+    "dex": {
+      "paldea": 218
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-336",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-339",
+    "nationalId": 339,
+    "name": "Barboach",
+    "species": "Barboach",
+    "artworkId": 339,
+    "dex": {
+      "paldea": 168,
+      "kitakami": 162
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-339",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-340",
+    "nationalId": 340,
+    "name": "Whiscash",
+    "species": "Whiscash",
+    "artworkId": 340,
+    "dex": {
+      "paldea": 169,
+      "kitakami": 163
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-340",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-341",
+    "nationalId": 341,
+    "name": "Corphish",
+    "species": "Corphish",
+    "artworkId": 341,
+    "dex": {
+      "kitakami": 11
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-341",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-342",
+    "nationalId": 342,
+    "name": "Crawdaunt",
+    "species": "Crawdaunt",
+    "artworkId": 342,
+    "dex": {
+      "kitakami": 12
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-342",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-349",
+    "nationalId": 349,
+    "name": "Feebas",
+    "species": "Feebas",
+    "artworkId": 349,
+    "dex": {
+      "kitakami": 158
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-349",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-350",
+    "nationalId": 350,
+    "name": "Milotic",
+    "species": "Milotic",
+    "artworkId": 350,
+    "dex": {
+      "kitakami": 159
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-350",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-353",
+    "nationalId": 353,
+    "name": "Shuppet",
+    "species": "Shuppet",
+    "artworkId": 353,
+    "dex": {
+      "paldea": 298
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-353",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-354",
+    "nationalId": 354,
+    "name": "Banette",
+    "species": "Banette",
+    "artworkId": 354,
+    "dex": {
+      "paldea": 299
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-354",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-355",
+    "nationalId": 355,
+    "name": "Duskull",
+    "species": "Duskull",
+    "artworkId": 355,
+    "dex": {
+      "kitakami": 139
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-355",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-356",
+    "nationalId": 356,
+    "name": "Dusclops",
+    "species": "Dusclops",
+    "artworkId": 356,
+    "dex": {
+      "kitakami": 140
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-356",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-357",
+    "nationalId": 357,
+    "name": "Tropius",
+    "species": "Tropius",
+    "artworkId": 357,
+    "dex": {
+      "paldea": 246
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-357",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-358",
+    "nationalId": 358,
+    "name": "Chimecho",
+    "species": "Chimecho",
+    "artworkId": 358,
+    "dex": {
+      "kitakami": 143
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-358",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-361",
+    "nationalId": 361,
+    "name": "Snorunt",
+    "species": "Snorunt",
+    "artworkId": 361,
+    "dex": {
+      "paldea": 357,
+      "kitakami": 172
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-361",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-362",
+    "nationalId": 362,
+    "name": "Glalie",
+    "species": "Glalie",
+    "artworkId": 362,
+    "dex": {
+      "paldea": 358,
+      "kitakami": 173
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-362",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-370",
+    "nationalId": 370,
+    "name": "Luvdisc",
+    "species": "Luvdisc",
+    "artworkId": 370,
+    "dex": {
+      "paldea": 332
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-370",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-371",
+    "nationalId": 371,
+    "name": "Bagon",
+    "species": "Bagon",
+    "artworkId": 371,
+    "dex": {
+      "paldea": 276
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-371",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-372",
+    "nationalId": 372,
+    "name": "Shelgon",
+    "species": "Shelgon",
+    "artworkId": 372,
+    "dex": {
+      "paldea": 277
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-372",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-373",
+    "nationalId": 373,
+    "name": "Salamence",
+    "species": "Salamence",
+    "artworkId": 373,
+    "dex": {
+      "paldea": 278
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-373",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-396",
+    "nationalId": 396,
+    "name": "Starly",
+    "species": "Starly",
+    "artworkId": 396,
+    "dex": {
+      "paldea": 97,
+      "kitakami": 28
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-396",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-397",
+    "nationalId": 397,
+    "name": "Staravia",
+    "species": "Staravia",
+    "artworkId": 397,
+    "dex": {
+      "paldea": 98,
+      "kitakami": 29
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-397",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-398",
+    "nationalId": 398,
+    "name": "Staraptor",
+    "species": "Staraptor",
+    "artworkId": 398,
+    "dex": {
+      "paldea": 99,
+      "kitakami": 30
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-398",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-401",
+    "nationalId": 401,
+    "name": "Kricketot",
+    "species": "Kricketot",
+    "artworkId": 401,
+    "dex": {
+      "paldea": 33,
+      "kitakami": 61
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-401",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-402",
+    "nationalId": 402,
+    "name": "Kricketune",
+    "species": "Kricketune",
+    "artworkId": 402,
+    "dex": {
+      "paldea": 34,
+      "kitakami": 62
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-402",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-403",
+    "nationalId": 403,
+    "name": "Shinx",
+    "species": "Shinx",
+    "artworkId": 403,
+    "dex": {
+      "paldea": 94,
+      "kitakami": 109
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-403",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-404",
+    "nationalId": 404,
+    "name": "Luxio",
+    "species": "Luxio",
+    "artworkId": 404,
+    "dex": {
+      "paldea": 95,
+      "kitakami": 110
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-404",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-405",
+    "nationalId": 405,
+    "name": "Luxray",
+    "species": "Luxray",
+    "artworkId": 405,
+    "dex": {
+      "paldea": 96,
+      "kitakami": 111
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-405",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-415",
+    "nationalId": 415,
+    "name": "Combee",
+    "species": "Combee",
+    "artworkId": 415,
+    "dex": {
+      "paldea": 38
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-415",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-416",
+    "nationalId": 416,
+    "name": "Vespiquen",
+    "species": "Vespiquen",
+    "artworkId": 416,
+    "dex": {
+      "paldea": 39
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-416",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-417",
+    "nationalId": 417,
+    "name": "Pachirisu",
+    "species": "Pachirisu",
+    "artworkId": 417,
+    "dex": {
+      "paldea": 201,
+      "kitakami": 63
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-417",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-418",
+    "nationalId": 418,
+    "name": "Buizel",
+    "species": "Buizel",
+    "artworkId": 418,
+    "dex": {
+      "paldea": 51
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-418",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-419",
+    "nationalId": 419,
+    "name": "Floatzel",
+    "species": "Floatzel",
+    "artworkId": 419,
+    "dex": {
+      "paldea": 52
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-419",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-422",
+    "nationalId": 422,
+    "name": "Shellos",
+    "species": "Shellos",
+    "artworkId": 422,
+    "dex": {
+      "paldea": 327
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-422",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-423",
+    "nationalId": 423,
+    "name": "Gastrodon",
+    "species": "Gastrodon",
+    "artworkId": 423,
+    "dex": {
+      "paldea": 328
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-423",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-424",
+    "nationalId": 424,
+    "name": "Ambipom",
+    "species": "Ambipom",
+    "artworkId": 424,
+    "dex": {
+      "kitakami": 48
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-424",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-425",
+    "nationalId": 425,
+    "name": "Drifloon",
+    "species": "Drifloon",
+    "artworkId": 425,
+    "dex": {
+      "paldea": 143
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-425",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-426",
+    "nationalId": 426,
+    "name": "Drifblim",
+    "species": "Drifblim",
+    "artworkId": 426,
+    "dex": {
+      "paldea": 144
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-426",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-429",
+    "nationalId": 429,
+    "name": "Mismagius",
+    "species": "Mismagius",
+    "artworkId": 429,
+    "dex": {
+      "paldea": 115
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-429",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-430",
+    "nationalId": 430,
+    "name": "Honchkrow",
+    "species": "Honchkrow",
+    "artworkId": 430,
+    "dex": {
+      "paldea": 233
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-430",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-433",
+    "nationalId": 433,
+    "name": "Chingling",
+    "species": "Chingling",
+    "artworkId": 433,
+    "dex": {
+      "kitakami": 142
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-433",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-434",
+    "nationalId": 434,
+    "name": "Stunky",
+    "species": "Stunky",
+    "artworkId": 434,
+    "dex": {
+      "paldea": 226
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-434",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-435",
+    "nationalId": 435,
+    "name": "Skuntank",
+    "species": "Skuntank",
+    "artworkId": 435,
+    "dex": {
+      "paldea": 227
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-435",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-436",
+    "nationalId": 436,
+    "name": "Bronzor",
+    "species": "Bronzor",
+    "artworkId": 436,
+    "dex": {
+      "paldea": 153,
+      "kitakami": 154
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-436",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-437",
+    "nationalId": 437,
+    "name": "Bronzong",
+    "species": "Bronzong",
+    "artworkId": 437,
+    "dex": {
+      "paldea": 154,
+      "kitakami": 155
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-437",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-438",
+    "nationalId": 438,
+    "name": "Bonsly",
+    "species": "Bonsly",
+    "artworkId": 438,
+    "dex": {
+      "paldea": 87,
+      "kitakami": 83
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-438",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-440",
+    "nationalId": 440,
+    "name": "Happiny",
+    "species": "Happiny",
+    "artworkId": 440,
+    "dex": {
+      "paldea": 43
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-440",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-442",
+    "nationalId": 442,
+    "name": "Spiritomb",
+    "species": "Spiritomb",
+    "artworkId": 442,
+    "dex": {
+      "paldea": 302
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-442",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-443",
+    "nationalId": 443,
+    "name": "Gible",
+    "species": "Gible",
+    "artworkId": 443,
+    "dex": {
+      "paldea": 126,
+      "kitakami": 164
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-443",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-444",
+    "nationalId": 444,
+    "name": "Gabite",
+    "species": "Gabite",
+    "artworkId": 444,
+    "dex": {
+      "paldea": 127,
+      "kitakami": 165
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-444",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-445",
+    "nationalId": 445,
+    "name": "Garchomp",
+    "species": "Garchomp",
+    "artworkId": 445,
+    "dex": {
+      "paldea": 128,
+      "kitakami": 166
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-445",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-446",
+    "nationalId": 446,
+    "name": "Munchlax",
+    "species": "Munchlax",
+    "artworkId": 446,
+    "dex": {
+      "kitakami": 102
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-446",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-447",
+    "nationalId": 447,
+    "name": "Riolu",
+    "species": "Riolu",
+    "artworkId": 447,
+    "dex": {
+      "paldea": 163,
+      "kitakami": 64
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-447",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-448",
+    "nationalId": 448,
+    "name": "Lucario",
+    "species": "Lucario",
+    "artworkId": 448,
+    "dex": {
+      "paldea": 164,
+      "kitakami": 65
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-448",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-449",
+    "nationalId": 449,
+    "name": "Hippopotas",
+    "species": "Hippopotas",
+    "artworkId": 449,
+    "dex": {
+      "paldea": 265
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-449",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-450",
+    "nationalId": 450,
+    "name": "Hippowdon",
+    "species": "Hippowdon",
+    "artworkId": 450,
+    "dex": {
+      "paldea": 266
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-450",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-453",
+    "nationalId": 453,
+    "name": "Croagunk",
+    "species": "Croagunk",
+    "artworkId": 453,
+    "dex": {
+      "paldea": 175
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-453",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-454",
+    "nationalId": 454,
+    "name": "Toxicroak",
+    "species": "Toxicroak",
+    "artworkId": 454,
+    "dex": {
+      "paldea": 176
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-454",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-456",
+    "nationalId": 456,
+    "name": "Finneon",
+    "species": "Finneon",
+    "artworkId": 456,
+    "dex": {
+      "paldea": 333
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-456",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-457",
+    "nationalId": 457,
+    "name": "Lumineon",
+    "species": "Lumineon",
+    "artworkId": 457,
+    "dex": {
+      "paldea": 334
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-457",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-459",
+    "nationalId": 459,
+    "name": "Snover",
+    "species": "Snover",
+    "artworkId": 459,
+    "dex": {
+      "paldea": 352
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-459",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-460",
+    "nationalId": 460,
+    "name": "Abomasnow",
+    "species": "Abomasnow",
+    "artworkId": 460,
+    "dex": {
+      "paldea": 353
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-460",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-461",
+    "nationalId": 461,
+    "name": "Weavile",
+    "species": "Weavile",
+    "artworkId": 461,
+    "dex": {
+      "paldea": 231,
+      "kitakami": 171
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-461",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-462",
+    "nationalId": 462,
+    "name": "Magnezone",
+    "species": "Magnezone",
+    "artworkId": 462,
+    "dex": {
+      "paldea": 211
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-462",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-469",
+    "nationalId": 469,
+    "name": "Yanmega",
+    "species": "Yanmega",
+    "artworkId": 469,
+    "dex": {
+      "kitakami": 4
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-469",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-470",
+    "nationalId": 470,
+    "name": "Leafeon",
+    "species": "Leafeon",
+    "artworkId": 470,
+    "dex": {
+      "paldea": 185
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-470",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-471",
+    "nationalId": 471,
+    "name": "Glaceon",
+    "species": "Glaceon",
+    "artworkId": 471,
+    "dex": {
+      "paldea": 186
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-471",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-472",
+    "nationalId": 472,
+    "name": "Gliscor",
+    "species": "Gliscor",
+    "artworkId": 472,
+    "dex": {
+      "kitakami": 122
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-472",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-473",
+    "nationalId": 473,
+    "name": "Mamoswine",
+    "species": "Mamoswine",
+    "artworkId": 473,
+    "dex": {
+      "kitakami": 52
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-473",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-475",
+    "nationalId": 475,
+    "name": "Gallade",
+    "species": "Gallade",
+    "artworkId": 475,
+    "dex": {
+      "paldea": 65,
+      "kitakami": 60
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-475",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-476",
+    "nationalId": 476,
+    "name": "Probopass",
+    "species": "Probopass",
+    "artworkId": 476,
+    "dex": {
+      "kitakami": 108
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-476",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-477",
+    "nationalId": 477,
+    "name": "Dusknoir",
+    "species": "Dusknoir",
+    "artworkId": 477,
+    "dex": {
+      "kitakami": 141
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-477",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-478",
+    "nationalId": 478,
+    "name": "Froslass",
+    "species": "Froslass",
+    "artworkId": 478,
+    "dex": {
+      "paldea": 359,
+      "kitakami": 174
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-478",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-479",
+    "nationalId": 479,
+    "name": "Rotom",
+    "species": "Rotom",
+    "artworkId": 479,
+    "dex": {
+      "paldea": 310
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-479",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-532",
+    "nationalId": 532,
+    "name": "Timburr",
+    "species": "Timburr",
+    "artworkId": 532,
+    "dex": {
+      "kitakami": 85
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-532",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-533",
+    "nationalId": 533,
+    "name": "Gurdurr",
+    "species": "Gurdurr",
+    "artworkId": 533,
+    "dex": {
+      "kitakami": 86
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-533",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-534",
+    "nationalId": 534,
+    "name": "Conkeldurr",
+    "species": "Conkeldurr",
+    "artworkId": 534,
+    "dex": {
+      "kitakami": 87
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-534",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-540",
+    "nationalId": 540,
+    "name": "Sewaddle",
+    "species": "Sewaddle",
+    "artworkId": 540,
+    "dex": {
+      "kitakami": 13
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-540",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-541",
+    "nationalId": 541,
+    "name": "Swadloon",
+    "species": "Swadloon",
+    "artworkId": 541,
+    "dex": {
+      "kitakami": 14
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-541",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-542",
+    "nationalId": 542,
+    "name": "Leavanny",
+    "species": "Leavanny",
+    "artworkId": 542,
+    "dex": {
+      "kitakami": 15
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-542",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-548",
+    "nationalId": 548,
+    "name": "Petilil",
+    "species": "Petilil",
+    "artworkId": 548,
+    "dex": {
+      "paldea": 104,
+      "kitakami": 66
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-548",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-549",
+    "nationalId": 549,
+    "name": "Lilligant",
+    "species": "Lilligant",
+    "artworkId": 549,
+    "dex": {
+      "paldea": 105,
+      "kitakami": 67
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-549",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-550",
+    "nationalId": 550,
+    "name": "Basculin (White-Striped)",
+    "species": "Basculin",
+    "artworkId": 10247,
+    "form": "The Kitakami Pokédex hunt is the White-Striped form.",
+    "dex": {
+      "paldea": 138,
+      "kitakami": 194
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-550",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-551",
+    "nationalId": 551,
+    "name": "Sandile",
+    "species": "Sandile",
+    "artworkId": 551,
+    "dex": {
+      "paldea": 267
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-551",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-552",
+    "nationalId": 552,
+    "name": "Krokorok",
+    "species": "Krokorok",
+    "artworkId": 552,
+    "dex": {
+      "paldea": 268
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-552",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-553",
+    "nationalId": 553,
+    "name": "Krookodile",
+    "species": "Krookodile",
+    "artworkId": 553,
+    "dex": {
+      "paldea": 269
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-553",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-570",
+    "nationalId": 570,
+    "name": "Zorua",
+    "species": "Zorua",
+    "artworkId": 570,
+    "dex": {
+      "paldea": 228
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-570",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-571",
+    "nationalId": 571,
+    "name": "Zoroark",
+    "species": "Zoroark",
+    "artworkId": 571,
+    "dex": {
+      "paldea": 229
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-571",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-574",
+    "nationalId": 574,
+    "name": "Gothita",
+    "species": "Gothita",
+    "artworkId": 574,
+    "dex": {
+      "paldea": 234
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-574",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-575",
+    "nationalId": 575,
+    "name": "Gothorita",
+    "species": "Gothorita",
+    "artworkId": 575,
+    "dex": {
+      "paldea": 235
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-575",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-576",
+    "nationalId": 576,
+    "name": "Gothitelle",
+    "species": "Gothitelle",
+    "artworkId": 576,
+    "dex": {
+      "paldea": 236
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-576",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-580",
+    "nationalId": 580,
+    "name": "Ducklett",
+    "species": "Ducklett",
+    "artworkId": 580,
+    "dex": {
+      "kitakami": 181
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-580",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-581",
+    "nationalId": 581,
+    "name": "Swanna",
+    "species": "Swanna",
+    "artworkId": 581,
+    "dex": {
+      "kitakami": 182
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-581",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-585",
+    "nationalId": 585,
+    "name": "Deerling",
+    "species": "Deerling",
+    "artworkId": 585,
+    "dex": {
+      "paldea": 190
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-585",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-586",
+    "nationalId": 586,
+    "name": "Sawsbuck",
+    "species": "Sawsbuck",
+    "artworkId": 586,
+    "dex": {
+      "paldea": 191
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-586",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-590",
+    "nationalId": 590,
+    "name": "Foongus",
+    "species": "Foongus",
+    "artworkId": 590,
+    "dex": {
+      "paldea": 205
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-590",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-591",
+    "nationalId": 591,
+    "name": "Amoonguss",
+    "species": "Amoonguss",
+    "artworkId": 591,
+    "dex": {
+      "paldea": 206
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-591",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-594",
+    "nationalId": 594,
+    "name": "Alomomola",
+    "species": "Alomomola",
+    "artworkId": 594,
+    "dex": {
+      "paldea": 336
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-594",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-602",
+    "nationalId": 602,
+    "name": "Tynamo",
+    "species": "Tynamo",
+    "artworkId": 602,
+    "dex": {
+      "paldea": 341,
+      "kitakami": 175
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-602",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-603",
+    "nationalId": 603,
+    "name": "Eelektrik",
+    "species": "Eelektrik",
+    "artworkId": 603,
+    "dex": {
+      "paldea": 342,
+      "kitakami": 176
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-603",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-604",
+    "nationalId": 604,
+    "name": "Eelektross",
+    "species": "Eelektross",
+    "artworkId": 604,
+    "dex": {
+      "paldea": 343,
+      "kitakami": 177
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-604",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-607",
+    "nationalId": 607,
+    "name": "Litwick",
+    "species": "Litwick",
+    "artworkId": 607,
+    "dex": {
+      "kitakami": 146
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-607",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-608",
+    "nationalId": 608,
+    "name": "Lampent",
+    "species": "Lampent",
+    "artworkId": 608,
+    "dex": {
+      "kitakami": 147
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-608",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-609",
+    "nationalId": 609,
+    "name": "Chandelure",
+    "species": "Chandelure",
+    "artworkId": 609,
+    "dex": {
+      "kitakami": 148
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-609",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-610",
+    "nationalId": 610,
+    "name": "Axew",
+    "species": "Axew",
+    "artworkId": 610,
+    "dex": {
+      "paldea": 155
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-610",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-611",
+    "nationalId": 611,
+    "name": "Fraxure",
+    "species": "Fraxure",
+    "artworkId": 611,
+    "dex": {
+      "paldea": 156
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-611",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-612",
+    "nationalId": 612,
+    "name": "Haxorus",
+    "species": "Haxorus",
+    "artworkId": 612,
+    "dex": {
+      "paldea": 157
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-612",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-613",
+    "nationalId": 613,
+    "name": "Cubchoo",
+    "species": "Cubchoo",
+    "artworkId": 613,
+    "dex": {
+      "paldea": 355
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-613",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-614",
+    "nationalId": 614,
+    "name": "Beartic",
+    "species": "Beartic",
+    "artworkId": 614,
+    "dex": {
+      "paldea": 356
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-614",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-615",
+    "nationalId": 615,
+    "name": "Cryogonal",
+    "species": "Cryogonal",
+    "artworkId": 615,
+    "dex": {
+      "paldea": 360
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-615",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-619",
+    "nationalId": 619,
+    "name": "Mienfoo",
+    "species": "Mienfoo",
+    "artworkId": 619,
+    "dex": {
+      "kitakami": 137
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-619",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-620",
+    "nationalId": 620,
+    "name": "Mienshao",
+    "species": "Mienshao",
+    "artworkId": 620,
+    "dex": {
+      "kitakami": 138
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-620",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-624",
+    "nationalId": 624,
+    "name": "Pawniard",
+    "species": "Pawniard",
+    "artworkId": 624,
+    "dex": {
+      "paldea": 367,
+      "kitakami": 186
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-624",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-625",
+    "nationalId": 625,
+    "name": "Bisharp",
+    "species": "Bisharp",
+    "artworkId": 625,
+    "dex": {
+      "paldea": 368,
+      "kitakami": 187
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-625",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-627",
+    "nationalId": 627,
+    "name": "Rufflet",
+    "species": "Rufflet",
+    "artworkId": 627,
+    "dex": {
+      "paldea": 365
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-627",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-628",
+    "nationalId": 628,
+    "name": "Braviary",
+    "species": "Braviary",
+    "artworkId": 628,
+    "dex": {
+      "paldea": 366
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-628",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-629",
+    "nationalId": 629,
+    "name": "Vullaby",
+    "species": "Vullaby",
+    "artworkId": 629,
+    "dex": {
+      "kitakami": 127
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-629",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-630",
+    "nationalId": 630,
+    "name": "Mandibuzz",
+    "species": "Mandibuzz",
+    "artworkId": 630,
+    "dex": {
+      "kitakami": 128
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-630",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-633",
+    "nationalId": 633,
+    "name": "Deino",
+    "species": "Deino",
+    "artworkId": 633,
+    "dex": {
+      "paldea": 370
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-633",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-634",
+    "nationalId": 634,
+    "name": "Zweilous",
+    "species": "Zweilous",
+    "artworkId": 634,
+    "dex": {
+      "paldea": 371
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-634",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-635",
+    "nationalId": 635,
+    "name": "Hydreigon",
+    "species": "Hydreigon",
+    "artworkId": 635,
+    "dex": {
+      "paldea": 372
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-635",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-636",
+    "nationalId": 636,
+    "name": "Larvesta",
+    "species": "Larvesta",
+    "artworkId": 636,
+    "dex": {
+      "paldea": 274
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-636",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-637",
+    "nationalId": 637,
+    "name": "Volcarona",
+    "species": "Volcarona",
+    "artworkId": 637,
+    "dex": {
+      "paldea": 275
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-637",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-661",
+    "nationalId": 661,
+    "name": "Fletchling",
+    "species": "Fletchling",
+    "artworkId": 661,
+    "dex": {
+      "paldea": 19
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-661",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-662",
+    "nationalId": 662,
+    "name": "Fletchinder",
+    "species": "Fletchinder",
+    "artworkId": 662,
+    "dex": {
+      "paldea": 20
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-662",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-663",
+    "nationalId": 663,
+    "name": "Talonflame",
+    "species": "Talonflame",
+    "artworkId": 663,
+    "dex": {
+      "paldea": 21
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-663",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-664",
+    "nationalId": 664,
+    "name": "Scatterbug",
+    "species": "Scatterbug",
+    "artworkId": 664,
+    "dex": {
+      "paldea": 35
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-664",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-665",
+    "nationalId": 665,
+    "name": "Spewpa",
+    "species": "Spewpa",
+    "artworkId": 665,
+    "dex": {
+      "paldea": 36
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-665",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-666",
+    "nationalId": 666,
+    "name": "Vivillon",
+    "species": "Vivillon",
+    "artworkId": 666,
+    "dex": {
+      "paldea": 37
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-666",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-667",
+    "nationalId": 667,
+    "name": "Litleo",
+    "species": "Litleo",
+    "artworkId": 667,
+    "dex": {
+      "paldea": 224
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-667",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-668",
+    "nationalId": 668,
+    "name": "Pyroar",
+    "species": "Pyroar",
+    "artworkId": 668,
+    "dex": {
+      "paldea": 225
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-668",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-669",
+    "nationalId": 669,
+    "name": "Flabébé",
+    "species": "Flabébé",
+    "artworkId": 669,
+    "dex": {
+      "paldea": 145
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-669",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-670",
+    "nationalId": 670,
+    "name": "Floette",
+    "species": "Floette",
+    "artworkId": 670,
+    "dex": {
+      "paldea": 146
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-670",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-671",
+    "nationalId": 671,
+    "name": "Florges",
+    "species": "Florges",
+    "artworkId": 671,
+    "dex": {
+      "paldea": 147
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-671",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-672",
+    "nationalId": 672,
+    "name": "Skiddo",
+    "species": "Skiddo",
+    "artworkId": 672,
+    "dex": {
+      "paldea": 221
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-672",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-673",
+    "nationalId": 673,
+    "name": "Gogoat",
+    "species": "Gogoat",
+    "artworkId": 673,
+    "dex": {
+      "paldea": 222
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-673",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-690",
+    "nationalId": 690,
+    "name": "Skrelp",
+    "species": "Skrelp",
+    "artworkId": 690,
+    "dex": {
+      "paldea": 337
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-690",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-691",
+    "nationalId": 691,
+    "name": "Dragalge",
+    "species": "Dragalge",
+    "artworkId": 691,
+    "dex": {
+      "paldea": 338
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-691",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-692",
+    "nationalId": 692,
+    "name": "Clauncher",
+    "species": "Clauncher",
+    "artworkId": 692,
+    "dex": {
+      "paldea": 339
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-692",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-693",
+    "nationalId": 693,
+    "name": "Clawitzer",
+    "species": "Clawitzer",
+    "artworkId": 693,
+    "dex": {
+      "paldea": 340
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-693",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-700",
+    "nationalId": 700,
+    "name": "Sylveon",
+    "species": "Sylveon",
+    "artworkId": 700,
+    "dex": {
+      "paldea": 187
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-700",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-701",
+    "nationalId": 701,
+    "name": "Hawlucha",
+    "species": "Hawlucha",
+    "artworkId": 701,
+    "dex": {
+      "paldea": 301
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-701",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-702",
+    "nationalId": 702,
+    "name": "Dedenne",
+    "species": "Dedenne",
+    "artworkId": 702,
+    "dex": {
+      "paldea": 200
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-702",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-703",
+    "nationalId": 703,
+    "name": "Carbink",
+    "species": "Carbink",
+    "artworkId": 703,
+    "dex": {
+      "kitakami": 167
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-703",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-704",
+    "nationalId": 704,
+    "name": "Goomy",
+    "species": "Goomy",
+    "artworkId": 704,
+    "dex": {
+      "paldea": 172,
+      "kitakami": 178
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-704",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-705",
+    "nationalId": 705,
+    "name": "Sliggoo",
+    "species": "Sliggoo",
+    "artworkId": 705,
+    "dex": {
+      "paldea": 173,
+      "kitakami": 179
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-705",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-706",
+    "nationalId": 706,
+    "name": "Goodra",
+    "species": "Goodra",
+    "artworkId": 706,
+    "dex": {
+      "paldea": 174,
+      "kitakami": 180
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-706",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-707",
+    "nationalId": 707,
+    "name": "Klefki",
+    "species": "Klefki",
+    "artworkId": 707,
+    "dex": {
+      "paldea": 240
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-707",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-708",
+    "nationalId": 708,
+    "name": "Phantump",
+    "species": "Phantump",
+    "artworkId": 708,
+    "dex": {
+      "kitakami": 68
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-708",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-709",
+    "nationalId": 709,
+    "name": "Trevenant",
+    "species": "Trevenant",
+    "artworkId": 709,
+    "dex": {
+      "kitakami": 69
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-709",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-712",
+    "nationalId": 712,
+    "name": "Bergmite",
+    "species": "Bergmite",
+    "artworkId": 712,
+    "dex": {
+      "paldea": 363
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-712",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-713",
+    "nationalId": 713,
+    "name": "Avalugg",
+    "species": "Avalugg",
+    "artworkId": 713,
+    "dex": {
+      "paldea": 364
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-713",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-714",
+    "nationalId": 714,
+    "name": "Noibat",
+    "species": "Noibat",
+    "artworkId": 714,
+    "dex": {
+      "paldea": 303,
+      "kitakami": 88
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-714",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-715",
+    "nationalId": 715,
+    "name": "Noivern",
+    "species": "Noivern",
+    "artworkId": 715,
+    "dex": {
+      "paldea": 304,
+      "kitakami": 89
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-715",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-734",
+    "nationalId": 734,
+    "name": "Yungoos",
+    "species": "Yungoos",
+    "artworkId": 734,
+    "dex": {
+      "paldea": 27
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-734",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-735",
+    "nationalId": 735,
+    "name": "Gumshoos",
+    "species": "Gumshoos",
+    "artworkId": 735,
+    "dex": {
+      "paldea": 28
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-735",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-736",
+    "nationalId": 736,
+    "name": "Grubbin",
+    "species": "Grubbin",
+    "artworkId": 736,
+    "dex": {
+      "kitakami": 112
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-736",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-737",
+    "nationalId": 737,
+    "name": "Charjabug",
+    "species": "Charjabug",
+    "artworkId": 737,
+    "dex": {
+      "kitakami": 113
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-737",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-738",
+    "nationalId": 738,
+    "name": "Vikavolt",
+    "species": "Vikavolt",
+    "artworkId": 738,
+    "dex": {
+      "kitakami": 114
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-738",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-739",
+    "nationalId": 739,
+    "name": "Crabrawler",
+    "species": "Crabrawler",
+    "artworkId": 739,
+    "dex": {
+      "paldea": 118
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-739",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-740",
+    "nationalId": 740,
+    "name": "Crabominable",
+    "species": "Crabominable",
+    "artworkId": 740,
+    "dex": {
+      "paldea": 119
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-740",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-741",
+    "nationalId": 741,
+    "name": "Oricorio",
+    "species": "Oricorio",
+    "artworkId": 741,
+    "dex": {
+      "paldea": 100,
+      "kitakami": 115
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-741",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-742",
+    "nationalId": 742,
+    "name": "Cutiefly",
+    "species": "Cutiefly",
+    "artworkId": 742,
+    "dex": {
+      "kitakami": 16
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-742",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-743",
+    "nationalId": 743,
+    "name": "Ribombee",
+    "species": "Ribombee",
+    "artworkId": 743,
+    "dex": {
+      "kitakami": 17
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-743",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-744",
+    "nationalId": 744,
+    "name": "Rockruff",
+    "species": "Rockruff",
+    "artworkId": 744,
+    "dex": {
+      "paldea": 89,
+      "kitakami": 70
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-744",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-745",
+    "nationalId": 745,
+    "name": "Lycanroc",
+    "species": "Lycanroc",
+    "artworkId": 745,
+    "dex": {
+      "paldea": 90,
+      "kitakami": 71
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-745",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-747",
+    "nationalId": 747,
+    "name": "Mareanie",
+    "species": "Mareanie",
+    "artworkId": 747,
+    "dex": {
+      "paldea": 344
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-747",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-748",
+    "nationalId": 748,
+    "name": "Toxapex",
+    "species": "Toxapex",
+    "artworkId": 748,
+    "dex": {
+      "paldea": 345
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-748",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-749",
+    "nationalId": 749,
+    "name": "Mudbray",
+    "species": "Mudbray",
+    "artworkId": 749,
+    "dex": {
+      "paldea": 272,
+      "kitakami": 129
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-749",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-750",
+    "nationalId": 750,
+    "name": "Mudsdale",
+    "species": "Mudsdale",
+    "artworkId": 750,
+    "dex": {
+      "paldea": 273,
+      "kitakami": 130
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-750",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-753",
+    "nationalId": 753,
+    "name": "Fomantis",
+    "species": "Fomantis",
+    "artworkId": 753,
+    "dex": {
+      "paldea": 247,
+      "kitakami": 31
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-753",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-754",
+    "nationalId": 754,
+    "name": "Lurantis",
+    "species": "Lurantis",
+    "artworkId": 754,
+    "dex": {
+      "paldea": 248,
+      "kitakami": 32
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-754",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-757",
+    "nationalId": 757,
+    "name": "Salandit",
+    "species": "Salandit",
+    "artworkId": 757,
+    "dex": {
+      "paldea": 120,
+      "kitakami": 168
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-757",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-758",
+    "nationalId": 758,
+    "name": "Salazzle",
+    "species": "Salazzle",
+    "artworkId": 758,
+    "dex": {
+      "paldea": 121,
+      "kitakami": 169
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-758",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-761",
+    "nationalId": 761,
+    "name": "Bounsweet",
+    "species": "Bounsweet",
+    "artworkId": 761,
+    "dex": {
+      "paldea": 81
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-761",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-762",
+    "nationalId": 762,
+    "name": "Steenee",
+    "species": "Steenee",
+    "artworkId": 762,
+    "dex": {
+      "paldea": 82
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-762",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-763",
+    "nationalId": 763,
+    "name": "Tsareena",
+    "species": "Tsareena",
+    "artworkId": 763,
+    "dex": {
+      "paldea": 83
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-763",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-765",
+    "nationalId": 765,
+    "name": "Oranguru",
+    "species": "Oranguru",
+    "artworkId": 765,
+    "dex": {
+      "paldea": 313
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-765",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-766",
+    "nationalId": 766,
+    "name": "Passimian",
+    "species": "Passimian",
+    "artworkId": 766,
+    "dex": {
+      "paldea": 314
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-766",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-769",
+    "nationalId": 769,
+    "name": "Sandygast",
+    "species": "Sandygast",
+    "artworkId": 769,
+    "dex": {
+      "paldea": 322
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-769",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-770",
+    "nationalId": 770,
+    "name": "Palossand",
+    "species": "Palossand",
+    "artworkId": 770,
+    "dex": {
+      "paldea": 323
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-770",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-775",
+    "nationalId": 775,
+    "name": "Komala",
+    "species": "Komala",
+    "artworkId": 775,
+    "dex": {
+      "paldea": 315
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-775",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-778",
+    "nationalId": 778,
+    "name": "Mimikyu",
+    "species": "Mimikyu",
+    "artworkId": 778,
+    "dex": {
+      "paldea": 239,
+      "kitakami": 189
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-778",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-779",
+    "nationalId": 779,
+    "name": "Bruxish",
+    "species": "Bruxish",
+    "artworkId": 779,
+    "dex": {
+      "paldea": 335
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-779",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-782",
+    "nationalId": 782,
+    "name": "Jangmo-o",
+    "species": "Jangmo-o",
+    "artworkId": 782,
+    "dex": {
+      "kitakami": 131
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-782",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-783",
+    "nationalId": 783,
+    "name": "Hakamo-o",
+    "species": "Hakamo-o",
+    "artworkId": 783,
+    "dex": {
+      "kitakami": 132
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-783",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-784",
+    "nationalId": 784,
+    "name": "Kommo-o",
+    "species": "Kommo-o",
+    "artworkId": 784,
+    "dex": {
+      "kitakami": 133
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-784",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-819",
+    "nationalId": 819,
+    "name": "Skwovet",
+    "species": "Skwovet",
+    "artworkId": 819,
+    "dex": {
+      "paldea": 29,
+      "kitakami": 72
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-819",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-820",
+    "nationalId": 820,
+    "name": "Greedent",
+    "species": "Greedent",
+    "artworkId": 820,
+    "dex": {
+      "paldea": 30,
+      "kitakami": 73
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-820",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-821",
+    "nationalId": 821,
+    "name": "Rookidee",
+    "species": "Rookidee",
+    "artworkId": 821,
+    "dex": {
+      "paldea": 40
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-821",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-822",
+    "nationalId": 822,
+    "name": "Corvisquire",
+    "species": "Corvisquire",
+    "artworkId": 822,
+    "dex": {
+      "paldea": 41
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-822",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-823",
+    "nationalId": 823,
+    "name": "Corviknight",
+    "species": "Corviknight",
+    "artworkId": 823,
+    "dex": {
+      "paldea": 42
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-823",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-833",
+    "nationalId": 833,
+    "name": "Chewtle",
+    "species": "Chewtle",
+    "artworkId": 833,
+    "dex": {
+      "paldea": 57,
+      "kitakami": 183
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-833",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-834",
+    "nationalId": 834,
+    "name": "Drednaw",
+    "species": "Drednaw",
+    "artworkId": 834,
+    "dex": {
+      "paldea": 58,
+      "kitakami": 184
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-834",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-837",
+    "nationalId": 837,
+    "name": "Rolycoly",
+    "species": "Rolycoly",
+    "artworkId": 837,
+    "dex": {
+      "paldea": 91
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-837",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-838",
+    "nationalId": 838,
+    "name": "Carkol",
+    "species": "Carkol",
+    "artworkId": 838,
+    "dex": {
+      "paldea": 92
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-838",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-839",
+    "nationalId": 839,
+    "name": "Coalossal",
+    "species": "Coalossal",
+    "artworkId": 839,
+    "dex": {
+      "paldea": 93
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-839",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-840",
+    "nationalId": 840,
+    "name": "Applin",
+    "species": "Applin",
+    "artworkId": 840,
+    "dex": {
+      "paldea": 108,
+      "kitakami": 33
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-840",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-841",
+    "nationalId": 841,
+    "name": "Flapple",
+    "species": "Flapple",
+    "artworkId": 841,
+    "dex": {
+      "paldea": 109,
+      "kitakami": 34
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-841",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-842",
+    "nationalId": 842,
+    "name": "Appletun",
+    "species": "Appletun",
+    "artworkId": 842,
+    "dex": {
+      "paldea": 110,
+      "kitakami": 35
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-842",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-843",
+    "nationalId": 843,
+    "name": "Silicobra",
+    "species": "Silicobra",
+    "artworkId": 843,
+    "dex": {
+      "paldea": 270
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-843",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-844",
+    "nationalId": 844,
+    "name": "Sandaconda",
+    "species": "Sandaconda",
+    "artworkId": 844,
+    "dex": {
+      "paldea": 271
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-844",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-845",
+    "nationalId": 845,
+    "name": "Cramorant",
+    "species": "Cramorant",
+    "artworkId": 845,
+    "dex": {
+      "kitakami": 185
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-845",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-846",
+    "nationalId": 846,
+    "name": "Arrokuda",
+    "species": "Arrokuda",
+    "artworkId": 846,
+    "dex": {
+      "paldea": 136,
+      "kitakami": 90
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-846",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-847",
+    "nationalId": 847,
+    "name": "Barraskewda",
+    "species": "Barraskewda",
+    "artworkId": 847,
+    "dex": {
+      "paldea": 137,
+      "kitakami": 91
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-847",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-848",
+    "nationalId": 848,
+    "name": "Toxel",
+    "species": "Toxel",
+    "artworkId": 848,
+    "dex": {
+      "paldea": 198
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-848",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-849",
+    "nationalId": 849,
+    "name": "Toxtricity",
+    "species": "Toxtricity",
+    "artworkId": 849,
+    "dex": {
+      "paldea": 199
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-849",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-854",
+    "nationalId": 854,
+    "name": "Sinistea",
+    "species": "Sinistea",
+    "artworkId": 854,
+    "dex": {
+      "paldea": 237
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-854",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-855",
+    "nationalId": 855,
+    "name": "Polteageist",
+    "species": "Polteageist",
+    "artworkId": 855,
+    "dex": {
+      "paldea": 238
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-855",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-856",
+    "nationalId": 856,
+    "name": "Hatenna",
+    "species": "Hatenna",
+    "artworkId": 856,
+    "dex": {
+      "paldea": 282,
+      "kitakami": 92
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-856",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-857",
+    "nationalId": 857,
+    "name": "Hattrem",
+    "species": "Hattrem",
+    "artworkId": 857,
+    "dex": {
+      "paldea": 283,
+      "kitakami": 93
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-857",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-858",
+    "nationalId": 858,
+    "name": "Hatterene",
+    "species": "Hatterene",
+    "artworkId": 858,
+    "dex": {
+      "paldea": 284,
+      "kitakami": 94
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-858",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-859",
+    "nationalId": 859,
+    "name": "Impidimp",
+    "species": "Impidimp",
+    "artworkId": 859,
+    "dex": {
+      "paldea": 285,
+      "kitakami": 190
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-859",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-860",
+    "nationalId": 860,
+    "name": "Morgrem",
+    "species": "Morgrem",
+    "artworkId": 860,
+    "dex": {
+      "paldea": 286,
+      "kitakami": 191
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-860",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-861",
+    "nationalId": 861,
+    "name": "Grimmsnarl",
+    "species": "Grimmsnarl",
+    "artworkId": 861,
+    "dex": {
+      "paldea": 287,
+      "kitakami": 192
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-861",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-870",
+    "nationalId": 870,
+    "name": "Falinks",
+    "species": "Falinks",
+    "artworkId": 870,
+    "dex": {
+      "paldea": 300
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-870",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-871",
+    "nationalId": 871,
+    "name": "Pincurchin",
+    "species": "Pincurchin",
+    "artworkId": 871,
+    "dex": {
+      "paldea": 321
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-871",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-872",
+    "nationalId": 872,
+    "name": "Snom",
+    "species": "Snom",
+    "artworkId": 872,
+    "dex": {
+      "paldea": 350
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-872",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-873",
+    "nationalId": 873,
+    "name": "Frosmoth",
+    "species": "Frosmoth",
+    "artworkId": 873,
+    "dex": {
+      "paldea": 351
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-873",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-874",
+    "nationalId": 874,
+    "name": "Stonjourner",
+    "species": "Stonjourner",
+    "artworkId": 874,
+    "dex": {
+      "paldea": 319
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-874",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-875",
+    "nationalId": 875,
+    "name": "Eiscue",
+    "species": "Eiscue",
+    "artworkId": 875,
+    "dex": {
+      "paldea": 320
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-875",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-876",
+    "nationalId": 876,
+    "name": "Indeedee",
+    "species": "Indeedee",
+    "artworkId": 876,
+    "dex": {
+      "paldea": 241,
+      "kitakami": 193
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-876",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-877",
+    "nationalId": 877,
+    "name": "Morpeko",
+    "species": "Morpeko",
+    "artworkId": 877,
+    "dex": {
+      "kitakami": 95
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-877",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-878",
+    "nationalId": 878,
+    "name": "Cufant",
+    "species": "Cufant",
+    "artworkId": 878,
+    "dex": {
+      "paldea": 124
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-878",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-879",
+    "nationalId": 879,
+    "name": "Copperajah",
+    "species": "Copperajah",
+    "artworkId": 879,
+    "dex": {
+      "paldea": 125
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-879",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-885",
+    "nationalId": 885,
+    "name": "Dreepy",
+    "species": "Dreepy",
+    "artworkId": 885,
+    "dex": {
+      "paldea": 305
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-885",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-886",
+    "nationalId": 886,
+    "name": "Drakloak",
+    "species": "Drakloak",
+    "artworkId": 886,
+    "dex": {
+      "paldea": 306
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-886",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-887",
+    "nationalId": 887,
+    "name": "Dragapult",
+    "species": "Dragapult",
+    "artworkId": 887,
+    "dex": {
+      "paldea": 307
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-887",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-901",
+    "nationalId": 901,
+    "name": "Ursaluna (Bloodmoon)",
+    "species": "Ursaluna",
+    "artworkId": 10272,
+    "form": "The Kitakami Pokédex entry is the Bloodmoon form.",
+    "dex": {
+      "kitakami": 196
+    },
+    "huntable": false,
+    "restriction": "The Kitakami Pokédex entry is Bloodmoon Ursaluna, which cannot appear shiny.",
+    "types": [],
+    "family": "species-901",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-902",
+    "nationalId": 902,
+    "name": "Basculegion",
+    "species": "Basculegion",
+    "artworkId": 902,
+    "dex": {
+      "kitakami": 195
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-902",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-906",
+    "nationalId": 906,
+    "name": "Sprigatito",
+    "species": "Sprigatito",
+    "artworkId": 906,
+    "dex": {
+      "paldea": 1
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-906",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-907",
+    "nationalId": 907,
+    "name": "Floragato",
+    "species": "Floragato",
+    "artworkId": 907,
+    "dex": {
+      "paldea": 2
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-907",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-908",
+    "nationalId": 908,
+    "name": "Meowscarada",
+    "species": "Meowscarada",
+    "artworkId": 908,
+    "dex": {
+      "paldea": 3
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-908",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-909",
+    "nationalId": 909,
+    "name": "Fuecoco",
+    "species": "Fuecoco",
+    "artworkId": 909,
+    "dex": {
+      "paldea": 4
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-909",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-910",
+    "nationalId": 910,
+    "name": "Crocalor",
+    "species": "Crocalor",
+    "artworkId": 910,
+    "dex": {
+      "paldea": 5
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-910",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-911",
+    "nationalId": 911,
+    "name": "Skeledirge",
+    "species": "Skeledirge",
+    "artworkId": 911,
+    "dex": {
+      "paldea": 6
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-911",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-912",
+    "nationalId": 912,
+    "name": "Quaxly",
+    "species": "Quaxly",
+    "artworkId": 912,
+    "dex": {
+      "paldea": 7
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-912",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-913",
+    "nationalId": 913,
+    "name": "Quaxwell",
+    "species": "Quaxwell",
+    "artworkId": 913,
+    "dex": {
+      "paldea": 8
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-913",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-914",
+    "nationalId": 914,
+    "name": "Quaquaval",
+    "species": "Quaquaval",
+    "artworkId": 914,
+    "dex": {
+      "paldea": 9
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-914",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-915",
+    "nationalId": 915,
+    "name": "Lechonk",
+    "species": "Lechonk",
+    "artworkId": 915,
+    "dex": {
+      "paldea": 10
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-915",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-916",
+    "nationalId": 916,
+    "name": "Oinkologne",
+    "species": "Oinkologne",
+    "artworkId": 916,
+    "dex": {
+      "paldea": 11
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-916",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-917",
+    "nationalId": 917,
+    "name": "Tarountula",
+    "species": "Tarountula",
+    "artworkId": 917,
+    "dex": {
+      "paldea": 12
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-917",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-918",
+    "nationalId": 918,
+    "name": "Spidops",
+    "species": "Spidops",
+    "artworkId": 918,
+    "dex": {
+      "paldea": 13
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-918",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-919",
+    "nationalId": 919,
+    "name": "Nymble",
+    "species": "Nymble",
+    "artworkId": 919,
+    "dex": {
+      "paldea": 14
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-919",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-920",
+    "nationalId": 920,
+    "name": "Lokix",
+    "species": "Lokix",
+    "artworkId": 920,
+    "dex": {
+      "paldea": 15
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-920",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-921",
+    "nationalId": 921,
+    "name": "Pawmi",
+    "species": "Pawmi",
+    "artworkId": 921,
+    "dex": {
+      "paldea": 22
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-921",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-922",
+    "nationalId": 922,
+    "name": "Pawmo",
+    "species": "Pawmo",
+    "artworkId": 922,
+    "dex": {
+      "paldea": 23
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-922",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-923",
+    "nationalId": 923,
+    "name": "Pawmot",
+    "species": "Pawmot",
+    "artworkId": 923,
+    "dex": {
+      "paldea": 24
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-923",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-924",
+    "nationalId": 924,
+    "name": "Tandemaus",
+    "species": "Tandemaus",
+    "artworkId": 924,
+    "dex": {
+      "paldea": 71,
+      "kitakami": 97
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-924",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-925",
+    "nationalId": 925,
+    "name": "Maushold",
+    "species": "Maushold",
+    "artworkId": 925,
+    "dex": {
+      "paldea": 72,
+      "kitakami": 98
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-925",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-926",
+    "nationalId": 926,
+    "name": "Fidough",
+    "species": "Fidough",
+    "artworkId": 926,
+    "dex": {
+      "paldea": 76
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-926",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-927",
+    "nationalId": 927,
+    "name": "Dachsbun",
+    "species": "Dachsbun",
+    "artworkId": 927,
+    "dex": {
+      "paldea": 77
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-927",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-928",
+    "nationalId": 928,
+    "name": "Smoliv",
+    "species": "Smoliv",
+    "artworkId": 928,
+    "dex": {
+      "paldea": 84
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-928",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-929",
+    "nationalId": 929,
+    "name": "Dolliv",
+    "species": "Dolliv",
+    "artworkId": 929,
+    "dex": {
+      "paldea": 85
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-929",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-930",
+    "nationalId": 930,
+    "name": "Arboliva",
+    "species": "Arboliva",
+    "artworkId": 930,
+    "dex": {
+      "paldea": 86
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-930",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-931",
+    "nationalId": 931,
+    "name": "Squawkabilly",
+    "species": "Squawkabilly",
+    "artworkId": 931,
+    "dex": {
+      "paldea": 113
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-931",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-932",
+    "nationalId": 932,
+    "name": "Nacli",
+    "species": "Nacli",
+    "artworkId": 932,
+    "dex": {
+      "paldea": 129
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-932",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-933",
+    "nationalId": 933,
+    "name": "Naclstack",
+    "species": "Naclstack",
+    "artworkId": 933,
+    "dex": {
+      "paldea": 130
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-933",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-934",
+    "nationalId": 934,
+    "name": "Garganacl",
+    "species": "Garganacl",
+    "artworkId": 934,
+    "dex": {
+      "paldea": 131
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-934",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-935",
+    "nationalId": 935,
+    "name": "Charcadet",
+    "species": "Charcadet",
+    "artworkId": 935,
+    "dex": {
+      "paldea": 165
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-935",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-936",
+    "nationalId": 936,
+    "name": "Armarouge",
+    "species": "Armarouge",
+    "artworkId": 936,
+    "dex": {
+      "paldea": 166
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-936",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-937",
+    "nationalId": 937,
+    "name": "Ceruledge",
+    "species": "Ceruledge",
+    "artworkId": 937,
+    "dex": {
+      "paldea": 167
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-937",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-938",
+    "nationalId": 938,
+    "name": "Tadbulb",
+    "species": "Tadbulb",
+    "artworkId": 938,
+    "dex": {
+      "paldea": 170
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-938",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-939",
+    "nationalId": 939,
+    "name": "Bellibolt",
+    "species": "Bellibolt",
+    "artworkId": 939,
+    "dex": {
+      "paldea": 171
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-939",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-940",
+    "nationalId": 940,
+    "name": "Wattrel",
+    "species": "Wattrel",
+    "artworkId": 940,
+    "dex": {
+      "paldea": 177
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-940",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-941",
+    "nationalId": 941,
+    "name": "Kilowattrel",
+    "species": "Kilowattrel",
+    "artworkId": 941,
+    "dex": {
+      "paldea": 178
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-941",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-942",
+    "nationalId": 942,
+    "name": "Maschiff",
+    "species": "Maschiff",
+    "artworkId": 942,
+    "dex": {
+      "paldea": 196
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-942",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-943",
+    "nationalId": 943,
+    "name": "Mabosstiff",
+    "species": "Mabosstiff",
+    "artworkId": 943,
+    "dex": {
+      "paldea": 197
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-943",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-944",
+    "nationalId": 944,
+    "name": "Shroodle",
+    "species": "Shroodle",
+    "artworkId": 944,
+    "dex": {
+      "paldea": 202
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-944",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-945",
+    "nationalId": 945,
+    "name": "Grafaiai",
+    "species": "Grafaiai",
+    "artworkId": 945,
+    "dex": {
+      "paldea": 203
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-945",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-946",
+    "nationalId": 946,
+    "name": "Bramblin",
+    "species": "Bramblin",
+    "artworkId": 946,
+    "dex": {
+      "paldea": 242
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-946",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-947",
+    "nationalId": 947,
+    "name": "Brambleghast",
+    "species": "Brambleghast",
+    "artworkId": 947,
+    "dex": {
+      "paldea": 243
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-947",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-948",
+    "nationalId": 948,
+    "name": "Toedscool",
+    "species": "Toedscool",
+    "artworkId": 948,
+    "dex": {
+      "paldea": 244,
+      "kitakami": 74
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-948",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-949",
+    "nationalId": 949,
+    "name": "Toedscruel",
+    "species": "Toedscruel",
+    "artworkId": 949,
+    "dex": {
+      "paldea": 245,
+      "kitakami": 75
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-949",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-950",
+    "nationalId": 950,
+    "name": "Klawf",
+    "species": "Klawf",
+    "artworkId": 950,
+    "dex": {
+      "paldea": 249
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-950",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-951",
+    "nationalId": 951,
+    "name": "Capsakid",
+    "species": "Capsakid",
+    "artworkId": 951,
+    "dex": {
+      "paldea": 250
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-951",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-952",
+    "nationalId": 952,
+    "name": "Scovillain",
+    "species": "Scovillain",
+    "artworkId": 952,
+    "dex": {
+      "paldea": 251
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-952",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-953",
+    "nationalId": 953,
+    "name": "Rellor",
+    "species": "Rellor",
+    "artworkId": 953,
+    "dex": {
+      "paldea": 254
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-953",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-954",
+    "nationalId": 954,
+    "name": "Rabsca",
+    "species": "Rabsca",
+    "artworkId": 954,
+    "dex": {
+      "paldea": 255
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-954",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-955",
+    "nationalId": 955,
+    "name": "Flittle",
+    "species": "Flittle",
+    "artworkId": 955,
+    "dex": {
+      "paldea": 263
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-955",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-956",
+    "nationalId": 956,
+    "name": "Espathra",
+    "species": "Espathra",
+    "artworkId": 956,
+    "dex": {
+      "paldea": 264
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-956",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-957",
+    "nationalId": 957,
+    "name": "Tinkatink",
+    "species": "Tinkatink",
+    "artworkId": 957,
+    "dex": {
+      "paldea": 279
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-957",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-958",
+    "nationalId": 958,
+    "name": "Tinkatuff",
+    "species": "Tinkatuff",
+    "artworkId": 958,
+    "dex": {
+      "paldea": 280
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-958",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-959",
+    "nationalId": 959,
+    "name": "Tinkaton",
+    "species": "Tinkaton",
+    "artworkId": 959,
+    "dex": {
+      "paldea": 281
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-959",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-960",
+    "nationalId": 960,
+    "name": "Wiglett",
+    "species": "Wiglett",
+    "artworkId": 960,
+    "dex": {
+      "paldea": 288
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-960",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-961",
+    "nationalId": 961,
+    "name": "Wugtrio",
+    "species": "Wugtrio",
+    "artworkId": 961,
+    "dex": {
+      "paldea": 289
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-961",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-962",
+    "nationalId": 962,
+    "name": "Bombirdier",
+    "species": "Bombirdier",
+    "artworkId": 962,
+    "dex": {
+      "paldea": 290,
+      "kitakami": 134
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-962",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-963",
+    "nationalId": 963,
+    "name": "Finizen",
+    "species": "Finizen",
+    "artworkId": 963,
+    "dex": {
+      "paldea": 291
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-963",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-964",
+    "nationalId": 964,
+    "name": "Palafin",
+    "species": "Palafin",
+    "artworkId": 964,
+    "dex": {
+      "paldea": 292
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-964",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-965",
+    "nationalId": 965,
+    "name": "Varoom",
+    "species": "Varoom",
+    "artworkId": 965,
+    "dex": {
+      "paldea": 293
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-965",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-966",
+    "nationalId": 966,
+    "name": "Revavroom",
+    "species": "Revavroom",
+    "artworkId": 966,
+    "dex": {
+      "paldea": 294
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-966",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-967",
+    "nationalId": 967,
+    "name": "Cyclizar",
+    "species": "Cyclizar",
+    "artworkId": 967,
+    "dex": {
+      "paldea": 295
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-967",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-968",
+    "nationalId": 968,
+    "name": "Orthworm",
+    "species": "Orthworm",
+    "artworkId": 968,
+    "dex": {
+      "paldea": 296,
+      "kitakami": 96
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-968",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-969",
+    "nationalId": 969,
+    "name": "Glimmet",
+    "species": "Glimmet",
+    "artworkId": 969,
+    "dex": {
+      "paldea": 308,
+      "kitakami": 156
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-969",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-970",
+    "nationalId": 970,
+    "name": "Glimmora",
+    "species": "Glimmora",
+    "artworkId": 970,
+    "dex": {
+      "paldea": 309,
+      "kitakami": 157
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-970",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-971",
+    "nationalId": 971,
+    "name": "Greavard",
+    "species": "Greavard",
+    "artworkId": 971,
+    "dex": {
+      "paldea": 311
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-971",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-972",
+    "nationalId": 972,
+    "name": "Houndstone",
+    "species": "Houndstone",
+    "artworkId": 972,
+    "dex": {
+      "paldea": 312
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-972",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-973",
+    "nationalId": 973,
+    "name": "Flamigo",
+    "species": "Flamigo",
+    "artworkId": 973,
+    "dex": {
+      "paldea": 346
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-973",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-974",
+    "nationalId": 974,
+    "name": "Cetoddle",
+    "species": "Cetoddle",
+    "artworkId": 974,
+    "dex": {
+      "paldea": 361
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-974",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-975",
+    "nationalId": 975,
+    "name": "Cetitan",
+    "species": "Cetitan",
+    "artworkId": 975,
+    "dex": {
+      "paldea": 362
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-975",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-976",
+    "nationalId": 976,
+    "name": "Veluza",
+    "species": "Veluza",
+    "artworkId": 976,
+    "dex": {
+      "paldea": 373
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-976",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-977",
+    "nationalId": 977,
+    "name": "Dondozo",
+    "species": "Dondozo",
+    "artworkId": 977,
+    "dex": {
+      "paldea": 374
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-977",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-978",
+    "nationalId": 978,
+    "name": "Tatsugiri",
+    "species": "Tatsugiri",
+    "artworkId": 978,
+    "dex": {
+      "paldea": 375
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-978",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-979",
+    "nationalId": 979,
+    "name": "Annihilape",
+    "species": "Annihilape",
+    "artworkId": 979,
+    "dex": {
+      "paldea": 160,
+      "kitakami": 101
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-979",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-980",
+    "nationalId": 980,
+    "name": "Clodsire",
+    "species": "Clodsire",
+    "artworkId": 980,
+    "dex": {
+      "paldea": 54
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-980",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-981",
+    "nationalId": 981,
+    "name": "Farigiraf",
+    "species": "Farigiraf",
+    "artworkId": 981,
+    "dex": {
+      "paldea": 193
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-981",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-982",
+    "nationalId": 982,
+    "name": "Dudunsparce",
+    "species": "Dudunsparce",
+    "artworkId": 982,
+    "dex": {
+      "paldea": 189,
+      "kitakami": 161
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-982",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-983",
+    "nationalId": 983,
+    "name": "Kingambit",
+    "species": "Kingambit",
+    "artworkId": 983,
+    "dex": {
+      "paldea": 369,
+      "kitakami": 188
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-983",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-984",
+    "nationalId": 984,
+    "name": "Great Tusk",
+    "species": "Great Tusk",
+    "artworkId": 984,
+    "dex": {
+      "paldea": 376
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-984",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-985",
+    "nationalId": 985,
+    "name": "Scream Tail",
+    "species": "Scream Tail",
+    "artworkId": 985,
+    "dex": {
+      "paldea": 377
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-985",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-986",
+    "nationalId": 986,
+    "name": "Brute Bonnet",
+    "species": "Brute Bonnet",
+    "artworkId": 986,
+    "dex": {
+      "paldea": 378
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-986",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-987",
+    "nationalId": 987,
+    "name": "Flutter Mane",
+    "species": "Flutter Mane",
+    "artworkId": 987,
+    "dex": {
+      "paldea": 379
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-987",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-988",
+    "nationalId": 988,
+    "name": "Slither Wing",
+    "species": "Slither Wing",
+    "artworkId": 988,
+    "dex": {
+      "paldea": 380
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-988",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-989",
+    "nationalId": 989,
+    "name": "Sandy Shocks",
+    "species": "Sandy Shocks",
+    "artworkId": 989,
+    "dex": {
+      "paldea": 381
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-989",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-990",
+    "nationalId": 990,
+    "name": "Iron Treads",
+    "species": "Iron Treads",
+    "artworkId": 990,
+    "dex": {
+      "paldea": 382
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-990",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-991",
+    "nationalId": 991,
+    "name": "Iron Bundle",
+    "species": "Iron Bundle",
+    "artworkId": 991,
+    "dex": {
+      "paldea": 383
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-991",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-992",
+    "nationalId": 992,
+    "name": "Iron Hands",
+    "species": "Iron Hands",
+    "artworkId": 992,
+    "dex": {
+      "paldea": 384
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-992",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-993",
+    "nationalId": 993,
+    "name": "Iron Jugulis",
+    "species": "Iron Jugulis",
+    "artworkId": 993,
+    "dex": {
+      "paldea": 385
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-993",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-994",
+    "nationalId": 994,
+    "name": "Iron Moth",
+    "species": "Iron Moth",
+    "artworkId": 994,
+    "dex": {
+      "paldea": 386
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-994",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-995",
+    "nationalId": 995,
+    "name": "Iron Thorns",
+    "species": "Iron Thorns",
+    "artworkId": 995,
+    "dex": {
+      "paldea": 387
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-995",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-996",
+    "nationalId": 996,
+    "name": "Frigibax",
+    "species": "Frigibax",
+    "artworkId": 996,
+    "dex": {
+      "paldea": 388
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-996",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-997",
+    "nationalId": 997,
+    "name": "Arctibax",
+    "species": "Arctibax",
+    "artworkId": 997,
+    "dex": {
+      "paldea": 389
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-997",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-998",
+    "nationalId": 998,
+    "name": "Baxcalibur",
+    "species": "Baxcalibur",
+    "artworkId": 998,
+    "dex": {
+      "paldea": 390
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-998",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-999",
+    "nationalId": 999,
+    "name": "Gimmighoul",
+    "species": "Gimmighoul",
+    "artworkId": 999,
+    "dex": {
+      "paldea": 391
+    },
+    "huntable": false,
+    "restriction": "Shiny Gimmighoul has only been available through limited-time Tera Raid events.",
+    "types": [],
+    "family": "species-999",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-1000",
+    "nationalId": 1000,
+    "name": "Gholdengo",
+    "species": "Gholdengo",
+    "artworkId": 1000,
+    "dex": {
+      "paldea": 392
+    },
+    "huntable": false,
+    "restriction": "Requires a Shiny Gimmighoul from a limited-time event.",
+    "types": [],
+    "family": "species-1000",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-1001",
+    "nationalId": 1001,
+    "name": "Wo-Chien",
+    "species": "Wo-Chien",
+    "artworkId": 1001,
+    "dex": {
+      "paldea": 393
+    },
+    "huntable": false,
+    "restriction": "Its static encounter is shiny-locked; shiny availability has been event-based.",
+    "types": [],
+    "family": "species-1001",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-1002",
+    "nationalId": 1002,
+    "name": "Chien-Pao",
+    "species": "Chien-Pao",
+    "artworkId": 1002,
+    "dex": {
+      "paldea": 394
+    },
+    "huntable": false,
+    "restriction": "Its static encounter is shiny-locked; shiny availability has been event-based.",
+    "types": [],
+    "family": "species-1002",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-1003",
+    "nationalId": 1003,
+    "name": "Ting-Lu",
+    "species": "Ting-Lu",
+    "artworkId": 1003,
+    "dex": {
+      "paldea": 395
+    },
+    "huntable": false,
+    "restriction": "Its static encounter is shiny-locked; shiny availability has been event-based.",
+    "types": [],
+    "family": "species-1003",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-1004",
+    "nationalId": 1004,
+    "name": "Chi-Yu",
+    "species": "Chi-Yu",
+    "artworkId": 1004,
+    "dex": {
+      "paldea": 396
+    },
+    "huntable": false,
+    "restriction": "Its static encounter is shiny-locked; shiny availability has been event-based.",
+    "types": [],
+    "family": "species-1004",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-1005",
+    "nationalId": 1005,
+    "name": "Roaring Moon",
+    "species": "Roaring Moon",
+    "artworkId": 1005,
+    "dex": {
+      "paldea": 397
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-1005",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-1006",
+    "nationalId": 1006,
+    "name": "Iron Valiant",
+    "species": "Iron Valiant",
+    "artworkId": 1006,
+    "dex": {
+      "paldea": 398
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-1006",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-1007",
+    "nationalId": 1007,
+    "name": "Koraidon",
+    "species": "Koraidon",
+    "artworkId": 1007,
+    "dex": {
+      "paldea": 399
+    },
+    "huntable": false,
+    "restriction": "Cannot be shiny-hunted from its Scarlet/Violet encounters; shiny availability has been event-based.",
+    "types": [],
+    "family": "species-1007",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-1008",
+    "nationalId": 1008,
+    "name": "Miraidon",
+    "species": "Miraidon",
+    "artworkId": 1008,
+    "dex": {
+      "paldea": 400
+    },
+    "huntable": false,
+    "restriction": "Cannot be shiny-hunted from its Scarlet/Violet encounters; shiny availability has been event-based.",
+    "types": [],
+    "family": "species-1008",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-1011",
+    "nationalId": 1011,
+    "name": "Dipplin",
+    "species": "Dipplin",
+    "artworkId": 1011,
+    "dex": {
+      "kitakami": 36
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-1011",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-1012",
+    "nationalId": 1012,
+    "name": "Poltchageist",
+    "species": "Poltchageist",
+    "artworkId": 1012,
+    "dex": {
+      "kitakami": 76
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-1012",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-1013",
+    "nationalId": 1013,
+    "name": "Sinistcha",
+    "species": "Sinistcha",
+    "artworkId": 1013,
+    "dex": {
+      "kitakami": 77
+    },
+    "huntable": true,
+    "types": [],
+    "family": "species-1013",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-1014",
+    "nationalId": 1014,
+    "name": "Okidogi",
+    "species": "Okidogi",
+    "artworkId": 1014,
+    "dex": {
+      "kitakami": 197
+    },
+    "huntable": false,
+    "restriction": "Cannot appear shiny.",
+    "types": [],
+    "family": "species-1014",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-1015",
+    "nationalId": 1015,
+    "name": "Munkidori",
+    "species": "Munkidori",
+    "artworkId": 1015,
+    "dex": {
+      "kitakami": 198
+    },
+    "huntable": false,
+    "restriction": "Cannot appear shiny.",
+    "types": [],
+    "family": "species-1015",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-1016",
+    "nationalId": 1016,
+    "name": "Fezandipiti",
+    "species": "Fezandipiti",
+    "artworkId": 1016,
+    "dex": {
+      "kitakami": 199
+    },
+    "huntable": false,
+    "restriction": "Cannot appear shiny.",
+    "types": [],
+    "family": "species-1016",
+    "confidence": "verified"
+  },
+  {
+    "id": "species-1017",
+    "nationalId": 1017,
+    "name": "Ogerpon",
+    "species": "Ogerpon",
+    "artworkId": 1017,
+    "dex": {
+      "kitakami": 200
+    },
+    "huntable": false,
+    "restriction": "Cannot appear shiny.",
+    "types": [],
+    "family": "species-1017",
+    "confidence": "verified"
+  }
+]
